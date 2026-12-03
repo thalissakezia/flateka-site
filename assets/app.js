@@ -93,7 +93,7 @@
 
 /* Medição de cliques no WhatsApp (GA4). Inativa até GA_ID ser preenchido. */
 (function () {
-  var GA_ID = ''; // ex.: 'G-XXXXXXXXXX'. Ao preencher, atualize a política de privacidade e de cookies.
+  var GA_ID = 'G-FL1QEFR214'; // ex.: 'G-XXXXXXXXXX'. Ao preencher, atualize a política de privacidade e de cookies.
   if (!GA_ID) return;
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
