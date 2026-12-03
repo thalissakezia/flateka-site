@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exemplo: relatório Raio-X — Flateka</title>
+<link rel="icon" href="assets/logo-icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=6">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header id="top"></header>
+<main id="conteudo">
+<section class="sec" style="padding-top:56px">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:24px">
+    <a href="exemplos.html">← Voltar aos exemplos</a>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+      <h1 style="font-size:clamp(30px,4vw,46px)">Relatório de Raio-X digital</h1>
+      <span class="demo-note">Projeto demonstrativo · empresa e dados fictícios</span>
+    </div>
+    <article class="report">
+      <header style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-bottom:1.5px solid var(--ink);padding-bottom:18px">
+        <div><p class="tag">Raio-X digital · outubro</p><h2 style="margin-top:6px">Studio Exemplo</h2><p class="muted">Salão de beleza · Nova Iguaçu</p></div>
+        <div style="text-align:right"><b style="font:800 22px var(--font-head)">Flateka</b><p class="small muted">Projeto demonstrativo · dados fictícios</p></div>
+      </header>
+      <section style="display:grid;grid-template-columns:minmax(150px,200px) 1fr;gap:28px;align-items:center" class="rx">
+        <div class="score"><span class="tag">Nota geral</span><b class="grad" id="score">0</b><span class="muted">de 100</span></div>
+        <div class="hbar" id="areas" style="margin:0"></div>
+      </section>
+      <section>
+        <h3 style="font-size:22px;margin-bottom:12px">Comparação com 2 concorrentes</h3>
+        <div class="scroll-x"><table>
+          <thead><tr><th>Item</th><th>Studio Exemplo</th><th>Concorrente A</th><th>Concorrente B</th></tr></thead>
+          <tbody>
+            <tr><td>Nota no Google</td><td><b>4,2</b></td><td>4,6</td><td>4,4</td></tr>
+            <tr><td>Nº de avaliações</td><td><b>38</b></td><td>212</td><td>96</td></tr>
+            <tr><td>Responde avaliações</td><td><b>Não</b></td><td>Sim</td><td>Às vezes</td></tr>
+            <tr><td>Agenda online</td><td><b>Não</b></td><td>Sim</td><td>Não</td></tr>
+            <tr><td>Posts por semana</td><td><b>2</b></td><td>4</td><td>3</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+      <section style="display:flex;flex-direction:column;gap:12px">
+        <h3 style="font-size:22px">As 3 oportunidades mais rápidas</h3>
+        <div class="card" style="flex-direction:row;justify-content:space-between;gap:16px;border-radius:16px;padding:16px 20px"><div><b>Pedir avaliação depois de cada atendimento</b><p class="muted small">Uma placa no balcão e uma mensagem automática no WhatsApp. Meta: 100 avaliações em 3 meses.</p></div><div style="text-align:right;flex:none"><span class="small muted">Esforço</span><br><b>Baixo</b></div></div>
+        <div class="card" style="flex-direction:row;justify-content:space-between;gap:16px;border-radius:16px;padding:16px 20px"><div><b>Responder todas as avaliações do Google</b><p class="muted small">Responder as 38 atuais e as novas em até 48 horas. Isso pesa na posição no Maps.</p></div><div style="text-align:right;flex:none"><span class="small muted">Esforço</span><br><b>Baixo</b></div></div>
+        <div class="card" style="flex-direction:row;justify-content:space-between;gap:16px;border-radius:16px;padding:16px 20px"><div><b>Abrir a agenda online</b><p class="muted small">O concorrente A já agenda pelo Instagram. Um link de agendamento na bio resolve.</p></div><div style="text-align:right;flex:none"><span class="small muted">Esforço</span><br><b>Médio</b></div></div>
+      </section>
+      <footer class="small muted" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:14px"><span>Flateka · flateka.com@gmail.com · (21) 97177-5223</span><span>Próxima revisão: janeiro</span></footer>
+    </article>
+  </div>
+</section>
+<section class="sec" style="padding-top:0">
+  <div class="wrap center" style="max-width:720px">
+    <h2>Quer o Raio-X da sua empresa?</h2>
+    <p class="lead">Pronto em até 48 horas, a partir de R$ 197.</p>
+    <a class="btn primary" href="#" id="cta">Pedir meu Raio-X</a>
+  </div>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="assets/app.js?v=6"></script>
+<script>
+document.getElementById('cta').href = FX.WA('Olá, vi o Raio-X de exemplo no site da Flateka e quero o da minha empresa.');
+var A = [['Perfil no Google', 58], ['Avaliações', 44], ['Instagram', 76], ['Site', 51], ['Atendimento', 81]];
+document.getElementById('areas').innerHTML = A.map(function (a) { return '<div><span>' + a[0] + '</span><strong>' + a[1] + '</strong></div><u><i style="width:' + a[1] + '%"></i></u>'; }).join('');
+var el = document.getElementById('score'), to = 62, t0 = performance.now(), red = matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function tick(t) { var k = red ? 1 : Math.min(1, (t - t0) / 1200); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(tick); })(t0);
+</script>
+<style>@media(max-width:600px){.report header{flex-direction:column}.report header>div:last-child{text-align:left!important}.report footer{flex-direction:column}.rx{grid-template-columns:1fr!important}.card[style*="row"]{flex-direction:column!important}}</style>
+</body>
+</html>

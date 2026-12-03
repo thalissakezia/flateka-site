@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exemplo: dashboard de vendas — Flateka</title>
+<link rel="icon" href="assets/logo-icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=6">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header id="top"></header>
+<main id="conteudo">
+<section class="sec" style="padding-top:56px">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:24px">
+    <a href="exemplos.html">← Voltar aos exemplos</a>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+      <h1 style="font-size:clamp(30px,4vw,46px)">Dashboard de vendas e atendimento</h1>
+      <span class="demo-note">Projeto demonstrativo · empresa e dados fictícios</span>
+    </div>
+    <div class="demo-frame">
+      <div class="dash">
+        <aside>
+          <b style="font:700 20px var(--font-head)">Loja Exemplo</b>
+          <nav aria-label="Páginas do painel" id="dnav" role="tablist"></nav>
+          <p class="small" style="color:#BFC2C8;margin-top:auto">Projeto demonstrativo · dados fictícios · Flateka</p>
+        </aside>
+        <main id="dmain" aria-live="polite"></main>
+      </div>
+    </div>
+    <p class="muted small">Clique nas abas do painel para navegar. Os números são de exemplo, para mostrar o formato da entrega.</p>
+  </div>
+</section>
+<section class="sec" style="padding-top:0">
+  <div class="wrap center" style="max-width:720px">
+    <h2>Quer algo assim para a sua empresa?</h2>
+    <p class="lead">Mostramos como ficaria com os dados e a marca do seu negócio.</p>
+    <a class="btn primary" href="#" id="cta">Agendar pelo WhatsApp</a>
+  </div>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="assets/app.js?v=6"></script>
+<script>
+document.getElementById('cta').href = FX.WA('Olá, vi o dashboard de exemplo no site da Flateka e quero algo assim.');
+var vals = [18.2, 21.5, 19.8, 24.1, 22.6, 26.3, 25.0, 28.4, 27.1, 30.2, 29.6, 32.8];
+var PG = {
+  'Visão geral': function () {
+    return '<div><p class="tag">Visão geral · outubro</p><h2 style="font-size:28px">Vendas e atendimento</h2><p class="small muted">Atualizado todo dia às 7h</p></div>' +
+      kpis([['Faturamento do mês', 'R$ 124,6 mil', '+12% sobre setembro'], ['Pedidos', '1.038', '+9% sobre setembro'], ['Ticket médio', 'R$ 120', '+3% sobre setembro'], ['Novos clientes', '214', '+18% sobre setembro']]) +
+      '<div class="chartbox"><b>Faturamento por semana (R$ mil)</b>' + bars(vals) + '</div>';
+  },
+  'Vendas': function () {
+    return '<div><p class="tag">Vendas · outubro</p><h2 style="font-size:28px">De onde vêm os clientes</h2></div>' +
+      '<div class="chartbox">' + h([['Instagram', 38], ['Google', 27], ['Indicação', 21], ['Placa no balcão', 14]]) + '</div>' +
+      '<div class="chartbox"><b>Faturamento por semana (R$ mil)</b>' + bars(vals.slice(4)) + '</div>';
+  },
+  'Atendimento': function () {
+    return '<div><p class="tag">Atendimento · WhatsApp</p><h2 style="font-size:28px">Respostas e resolução</h2></div>' +
+      kpis([['Tempo médio de resposta', '42 s', '-18 s sobre setembro'], ['Resolvidas sem humano', '68%', '+7 pontos'], ['Conversas no mês', '1.412', '+11%']]) +
+      '<div class="chartbox"><b>Conversas por horário</b>' + bars([4, 6, 9, 14, 18, 15, 11, 8, 13, 19, 16, 7], ['8h','9h','10h','11h','12h','13h','14h','15h','16h','17h','18h','19h']) + '</div>';
+  },
+  'Avaliações': function () {
+    return '<div><p class="tag">Avaliações · Google</p><h2 style="font-size:28px">O que os clientes dizem</h2></div>' +
+      kpis([['Nota média no Google', '4,7', '+0,2 em 3 meses'], ['Avaliações no mês', '38', '+24 pelas placas'], ['Respondidas em 48h', '96%', '+11 pontos']]) +
+      '<div class="chartbox"><b>Distribuição das notas</b>' + h([['5 estrelas', 78], ['4 estrelas', 14], ['3 estrelas', 5], ['1 a 2 estrelas', 3]]) + '</div>';
+  }
+};
+function kpis(a) { return '<div class="kpis">' + a.map(function (k) { return '<div><span class="muted small">' + k[0] + '</span><b>' + k[1] + '</b><em>' + k[2] + '</em></div>'; }).join('') + '</div>'; }
+function bars(v, l) {
+  var mx = Math.max.apply(null, v) * 1.08;
+  return '<div class="bars">' + v.map(function (n, i) { return '<div><span>' + String(n).replace('.', ',') + '</span><i style="height:' + Math.round(n / mx * 100) + '%"></i><span>' + (l ? l[i] : 'S' + (i + 1)) + '</span></div>'; }).join('') + '</div>';
+}
+function h(a) { return '<div class="hbar">' + a.map(function (o) { return '<div><span>' + o[0] + '</span><strong>' + o[1] + '%</strong></div><u><i style="width:' + o[1] + '%"></i></u>'; }).join('') + '</div>'; }
+var nav = document.getElementById('dnav'), main = document.getElementById('dmain');
+function go(name) {
+  main.innerHTML = PG[name]();
+  nav.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-selected', b.textContent === name); });
+}
+nav.innerHTML = Object.keys(PG).map(function (k) { return '<button role="tab" aria-selected="false">' + k + '</button>'; }).join('');
+nav.onclick = function (e) { if (e.target.tagName === 'BUTTON') go(e.target.textContent); };
+go('Visão geral');
+</script>
+</body>
+</html>
