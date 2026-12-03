@@ -90,3 +90,18 @@
 
   window.FX = { WA: WA, svg: svg, ICONS: ICONS, MAIL: MAIL };
 })();
+
+/* Medição de cliques no WhatsApp (GA4). Inativa até GA_ID ser preenchido. */
+(function () {
+  var GA_ID = ''; // ex.: 'G-XXXXXXXXXX'. Ao preencher, atualize a política de privacidade e de cookies.
+  if (!GA_ID) return;
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied' }); // sem cookies
+  gtag('js', new Date()); gtag('config', GA_ID, { allow_google_signals: false });
+  var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(s);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://wa.me/"]');
+    if (a) gtag('event', 'whatsapp_click', { page: location.pathname });
+  });
+})();
