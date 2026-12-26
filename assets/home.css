@@ -51,10 +51,10 @@
 .s-top b{font-weight:400;font-size:2.4em;letter-spacing:.04em}
 .m-salao em{justify-self:end;background:none;color:inherit;padding:0 0 .2em;border-bottom:2px solid var(--c);font-style:italic;font-size:1.15em}
 .s-cover{height:46cqw;padding:0 2.4em}
-.s-intro{display:grid;grid-template-columns:1.5fr 1fr;gap:3em;align-items:end;padding:2.4em 2.4em 5em}
-.s-intro strong{font-weight:400;font-size:5.6em;line-height:.9;letter-spacing:-.02em}
-.s-intro i{font-style:italic;color:var(--c);padding-left:1.2em}
-.s-intro p{font-size:1.25em}
+.s-intro{display:grid;justify-items:center;text-align:center;gap:1.6em;padding:3.2em 2.4em 5em}
+.s-intro strong{font-weight:400;font-size:4.8em;line-height:1;letter-spacing:-.01em}
+.s-intro i{display:block;font-style:italic;color:var(--c);white-space:nowrap}
+.s-intro p{font-size:1.35em;max-width:28em}
 .s-serv{display:grid;grid-template-columns:4fr 5fr;gap:3.5em;padding:0 2.4em 5em 0}
 .s-serv>img{aspect-ratio:3/4}
 .s-serv h4{font-size:3em;font-style:italic;font-weight:400}
