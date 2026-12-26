@@ -291,6 +291,9 @@
 /* no celular os modelos aparecem uma vez só e deslizam de lado */
 @media(max-width:800px){
   #hero-stage{display:none}
-  .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:12px}
+  .gallery{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;gap:16px;padding-bottom:12px}
   .gallery>.shotbox{flex:0 0 84%;scroll-snap-align:center}
+  /* no celular quem rola o exemplo é o dedo, depois do toque */
+  .shotbox .mini,.shotbox.on .mini{translate:none;transition:none}
+  .shotbox.on .screen{overflow-y:auto}
 }
