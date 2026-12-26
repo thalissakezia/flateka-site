@@ -114,7 +114,45 @@
   all('.shotbox').forEach(function (b) {
     var roll = function () { var m = $('.mini', b); b.style.setProperty('--roll', Math.min(0, b.querySelector('.screen').clientHeight - m.offsetHeight) + 'px'); };
     ['mouseenter', 'focus', 'click'].forEach(function (e) { b.addEventListener(e, function () { roll(); b.classList.add('on'); }); });
-    ['mouseleave', 'blur'].forEach(function (e) { b.addEventListener(e, function () { b.classList.remove('on'); }); });
+    var s = $('.screen', b), tip = document.createElement('p');
+    var leave = function () { b.classList.remove('on', 'manual'); s.scrollTop = 0; tip.textContent = ''; };
+    b.addEventListener('mouseleave', leave);
+    b.addEventListener('focusout', function (e) { if (!b.contains(e.relatedTarget)) leave(); });
+
+    /* botões de demonstração: o clique para a rolagem automática e passa o controle ao visitante */
+    var ctl = '.mini em,.w-slots i,.w-cal i,.c-hours u,.w-track li,.w-list li';
+    s.removeAttribute('aria-hidden');
+    [].forEach.call(s.querySelectorAll(ctl), function (c) { c.setAttribute('role', 'button'); c.tabIndex = 0; });
+    tip.className = 'demo-tip'; tip.setAttribute('role', 'status'); $('.browser', b).appendChild(tip);
+    b.addEventListener('click', function (e) {
+      if (!b.classList.contains('manual')) {
+        var y = -parseFloat(getComputedStyle($('.mini', b)).translate.split(' ')[1] || 0);
+        b.classList.add('manual'); if (y) s.scrollTop = y;
+      }
+      var c = e.target.closest(ctl);
+      if (!c) return;
+      [].forEach.call(c.parentNode.children, function (x) { x.classList.remove('pick', 'sel'); });
+      c.classList.add('pick');
+      var t = c.textContent.trim();
+      tip.textContent = 'Demonstração: ' + (
+        c.matches('.w-slots i,.c-hours u') ? 'horário ' + t + ' escolhido.' :
+        c.matches('.w-cal i') ? 'dia ' + c.querySelector('u').textContent + ' escolhido.' :
+        c.matches('.w-track li') ? 'carro na etapa "' + t + '".' :
+        c.matches('.w-list li') ? c.firstChild.textContent.trim() + ' na sua encomenda.' :
+        t === 'Como chegar' ? 'este botão abre o mapa.' : '"' + t + '" abre o WhatsApp da empresa.');
+      clearTimeout(tip.timer); tip.timer = setTimeout(function () { tip.textContent = ''; }, 2500);
+    });
+    b.addEventListener('keydown', function (e) {
+      if ((e.key === 'Enter' || e.key === ' ') && e.target.matches(ctl)) { e.preventDefault(); e.target.click(); }
+    });
+
+    /* as seções entram suavemente conforme aparecem dentro da moldura */
+    if (!still && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.remove('fx-out'); io.unobserve(x.target); } });
+      }, { root: s });
+      [].slice.call($('.mini', b).children, 1).forEach(function (el) { el.classList.add('fx-out'); io.observe(el); });
+    }
   });
 
   /* comparação arrastável */

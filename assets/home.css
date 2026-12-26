@@ -297,3 +297,18 @@
   .shotbox .mini,.shotbox.on .mini{translate:none;transition:none}
   .shotbox.on .screen{overflow-y:auto}
 }
+
+/* modelos interativos */
+.shotbox.manual .mini{translate:none;transition:none}
+.shotbox.manual .screen{overflow-y:auto}
+.shotbox .mini>*{transition:opacity .6s,transform .6s}
+.shotbox .mini>.fx-out{opacity:0;transform:translateY(6cqw)}
+.shotbox .mini [role=button]{cursor:pointer;transition:transform .15s,filter .15s}
+.shotbox .mini [role=button]:hover{filter:brightness(1.12)}
+.shotbox .mini [role=button]:active{transform:scale(.94)}
+.shotbox .mini [role=button]:focus-visible,.shotbox .mini .pick{outline:.25em solid var(--c);outline-offset:.15em}
+.demo-tip{position:absolute;left:10px;right:10px;bottom:10px;z-index:4;margin:0;padding:10px 14px;border-radius:10px;background:#17181B;color:#fff;font-size:12px;line-height:1.35;text-align:center;pointer-events:none}
+.demo-tip:empty{opacity:0;padding:0}
+/* depois do clique, só o que o visitante escolheu fica marcado */
+.shotbox.manual .w-slots i,.shotbox.manual .w-cal i{animation:none}
+.shotbox .w-slots i.pick,.shotbox .w-cal i.pick,.shotbox .c-hours u.pick{background:var(--c);color:var(--on)}
