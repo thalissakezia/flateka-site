@@ -47,7 +47,7 @@
       '<nav aria-label="Institucional"><h2>Institucional</h2><a href="index.html#sobre">Sobre nós</a><a href="servicos.html">Nossos serviços</a><a href="contato.html">Contato</a></nav>' +
       '<div><h2>Contato</h2><a href="' + WA(hi) + '" target="_blank" rel="noopener">WhatsApp (21) 97177-5223</a><a href="mailto:' + MAIL + '">' + MAIL + '</a></div>' +
       '<nav aria-label="Informações legais"><h2>Informações legais</h2><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="politica-de-cookies.html">Política de Cookies</a><a href="termos-de-uso.html">Termos de Uso</a><a href="protecao-de-dados-lgpd.html">Proteção de Dados e LGPD</a></nav>' +
-      '</div><div class="foot-copy"><div class="wrap"><p>© 2026 Flateka. Todos os direitos reservados.</p></div></div>';
+      '</div><div class="wrap"><ul class="seals"><li>🔒 Conexão segura (HTTPS)</li><li><a href="politica-de-privacidade.html">🛡️ Veja como cuidamos dos seus dados</a></li><li>💬 Atendimento direto pelo WhatsApp</li><li>📄 Preço combinado antes de começar</li></ul></div><div class="foot-copy"><div class="wrap"><p>© 2026 Flateka. Todos os direitos reservados.</p></div></div>';
   }
 
   // botão flutuante de WhatsApp

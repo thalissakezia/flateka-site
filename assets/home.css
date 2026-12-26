@@ -287,3 +287,10 @@
 .shotbox .browser{position:relative;transition:transform .25s}
 .shotbox .browser::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;padding:2px;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--x,50%) var(--y,50%),#FF7A00,transparent 70%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
 .shotbox:hover .browser::after{opacity:1}
+
+/* no celular os modelos aparecem uma vez só e deslizam de lado */
+@media(max-width:800px){
+  #hero-stage{display:none}
+  .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:12px}
+  .gallery>.shotbox{flex:0 0 84%;scroll-snap-align:center}
+}
