@@ -8,7 +8,7 @@
 <link rel="icon" href="assets/logo-icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=15">
 <link rel="canonical" href="https://flateka.web.app/avulsos">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Flateka">
 <meta property="og:title" content="Produtos avulsos — Flateka"><meta property="og:description" content="Plaquinha NFC e QR code, Raio-X, dashboard em Power BI, criação de site e perfil no Google Maps, sem plano e sem mensalidade.">
@@ -68,7 +68,7 @@
 </section>
 </main>
 <footer id="foot"></footer>
-<script src="assets/app.js?v=6"></script>
+<script src="assets/app.js?v=15"></script>
 <script>
 document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = FX.WA(a.dataset.wa); });
 var M = { google: ['Avaliação no Google', 'Sua opinião é muito importante', 'Avalie no Google'], instagram: ['Instagram', 'Acompanhe as novidades', 'Siga no Instagram'] };
@@ -95,15 +95,16 @@ function draw() {
 }
 draw();
 var O = [
-  ['search', 'Raio-X digital', 'Diagnóstico completo da presença online da sua empresa.', ['Nota de 0 a 100', 'Comparação com 2 concorrentes', 'As 3 melhorias mais rápidas', 'Pronto em até 48 horas'], 'R$ 197 a 297', 'Olá, quero o Raio-X digital avulso.'],
+  ['search', 'Raio-X digital', 'Diagnóstico completo da presença online da sua empresa.', ['Nota de 0 a 100', 'Comparação com 2 concorrentes', 'As 3 melhorias mais rápidas', 'Pronto em até 48 horas'], 'R$ 197', 'Olá, quero o Raio-X digital avulso.'],
   ['chart', 'Dashboard em Power BI', 'Um painel com os números do seu negócio, atualizado sozinho.', ['Vendas, atendimento e metas', 'Funciona no celular', 'Treinamento para usar'], 'a partir de R$ 500', 'Olá, quero um dashboard em Power BI.'],
-  ['site', 'Criação de Site', 'Uma página bonita no celular, com serviços, preços, mapa e WhatsApp.', ['Pronto para aparecer no Google', 'Botão de WhatsApp', 'Entrega em até 2 semanas'], 'a partir de R$ 450', 'Olá, quero a criação de um site.'],
-  ['pin', 'Perfil no Google Maps', 'Seu perfil revisado e completo para aparecer melhor na busca da região.', ['Fotos, horários e serviços', 'Categorias certas', 'Respostas às avaliações'], 'sob consulta', 'Olá, quero ajustar meu perfil no Google Maps.']
+  ['site', 'Criação de Site', 'Uma página bonita no celular, com serviços, preços, mapa e WhatsApp.', ['Ajuda a ser encontrado no Google', 'Botão de WhatsApp', 'Entrega em até 2 semanas'], 'a partir de R$ 450', 'Olá, quero a criação de um site.'],
+  ['pin', 'Perfil no Google Maps', 'Seu perfil revisado e completo para ajudar na busca da região.', ['Fotos, horários e serviços', 'Categorias certas', 'Respostas às avaliações'], 'sob consulta', 'Olá, quero ajustar meu perfil no Google Maps.']
 ];
 document.getElementById('others').innerHTML = O.map(function (o) {
   return '<article class="card spot"><span class="ic">' + FX.svg(FX.ICONS[o[0]]) + '</span><h3>' + o[1] + '</h3><p class="muted">' + o[2] + '</p><ul class="ticks">' + o[3].map(function (i) { return '<li>' + i + '</li>'; }).join('') + '</ul>' +
     '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:14px"><b>' + o[4] + '</b><a class="btn dark sm" href="' + FX.WA(o[5]) + '">Pedir</a></div></article>';
 }).join('');
 </script>
+<script src="assets/fx.js?v=3" defer></script>
 </body>
 </html>

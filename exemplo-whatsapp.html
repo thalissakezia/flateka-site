@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Exemplo: atendimento automático — Flateka</title>
+<meta name="description" content="Exemplo fictício de conversa com atendimento automático no WhatsApp para um salão.">
 <link rel="icon" href="assets/logo-icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=15">
 <link rel="canonical" href="https://flateka.web.app/exemplo-whatsapp">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Flateka">
-<meta property="og:title" content="Exemplo: atendimento automático — Flateka"><meta property="og:description" content="Exemplo: atendimento automático — Flateka Consultoria digital para pequenas empresas.">
+<meta property="og:title" content="Exemplo: atendimento automático — Flateka"><meta property="og:description" content="Exemplo fictício de conversa com atendimento automático no WhatsApp para um salão.">
 <meta property="og:url" content="https://flateka.web.app/exemplo-whatsapp"><meta property="og:image" content="https://flateka.web.app/assets/og-flateka.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -36,13 +37,13 @@
 <section class="sec" style="padding-top:0">
   <div class="wrap center" style="max-width:720px">
     <h2>Quer isso no WhatsApp da sua empresa?</h2>
-    <p class="lead">Atendimento automático a partir de R$ 250 por mês.</p>
+    <p class="lead">Atendimento automático a partir de R$ 250 por mês + instalação a partir de R$ 800.</p>
     <a class="btn primary" href="#" id="cta">Falar sobre o Atendimento</a>
   </div>
 </section>
 </main>
 <footer id="foot"></footer>
-<script src="assets/app.js?v=6"></script>
+<script src="assets/app.js?v=15"></script>
 <script>
 document.getElementById('cta').href = FX.WA('Olá, vi o atendimento automático de exemplo no site da Flateka e quero para a minha empresa.');
 var chat = document.getElementById('chat'), chips = document.getElementById('chips');
@@ -57,5 +58,6 @@ chips.onclick = function (e) {
   setTimeout(function () { add(0, R[b.textContent], '21:17'); chips.innerHTML = '<button id="again">Recomeçar a conversa</button>'; chips.firstChild.onclick = function (ev) { ev.stopPropagation(); chat.innerHTML = ''; location.reload(); }; }, 700);
 };
 </script>
+<script src="assets/fx.js?v=3" defer></script>
 </body>
 </html>

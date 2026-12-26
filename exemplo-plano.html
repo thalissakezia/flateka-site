@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Exemplo por plano | Flateka</title>
+<link rel="icon" href="assets/logo-icone.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500;700&family=Young+Serif&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding-bottom:84px;font:16px/1.6 var(--f);background:var(--bg);color:var(--fg)}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-family:var(--h);line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(38px,7vw,72px)}h2{font-size:clamp(28px,4vw,42px)}h3{font-size:22px}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.demo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:10px 20px;background:#101113;color:#fff;font:600 14px Inter,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-block:18px}
+.top b{font:700 24px var(--h)}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{min-height:44px;padding:0 14px;border:0;background:none;color:inherit;font:600 15px var(--f);cursor:pointer;border-bottom:3px solid transparent}
+nav button[aria-current=page]{border-color:var(--c)}
+section{padding:48px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border:0;border-radius:var(--r);background:var(--c);color:var(--on);font:700 15px var(--f);cursor:pointer}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.hero .ph{aspect-ratio:4/5;border-radius:var(--r2);overflow:hidden}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.cards .ph{aspect-ratio:4/3;border-radius:var(--r2);overflow:hidden;margin-bottom:12px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.gal .ph{aspect-ratio:1;border-radius:var(--r2);overflow:hidden}
+.box{background:var(--box);border-radius:var(--r2);padding:28px}
+.map{min-height:240px;border-radius:var(--r2);background:linear-gradient(115deg,transparent 47%,#fff 47% 51%,transparent 51%),repeating-linear-gradient(0deg,#dde3dc 0 52px,#fff 52px 60px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+label{display:block;font-weight:700;margin-bottom:12px}
+input,textarea{display:block;width:100%;min-height:48px;margin-top:4px;padding:12px;border:1px solid #9aa;border-radius:10px;font:inherit}
+details{border-bottom:1px solid rgba(128,128,128,.35)}summary{cursor:pointer;font-weight:700;padding:16px 0}
+footer{padding-block:28px;font-size:14px;opacity:.75}
+.bio{max-width:420px;margin:0 auto;padding:40px 22px;text-align:center}
+.bio .ph{width:132px;height:132px;margin:0 auto 18px;border-radius:50%;overflow:hidden;border:5px solid var(--c)}
+.bio h1{font-size:34px}
+.bio .btn{display:flex;width:100%;margin-bottom:12px}
+.bio .btn.line{background:none;color:var(--fg);border:2px solid var(--c)}
+.cta{position:fixed;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;padding:12px;background:#101113;color:#fff;font:600 14px Inter,sans-serif}
+.cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;background:#FF7A00;color:#17181B;font-weight:700;text-decoration:none}
+@media(max-width:700px){.hero,.two{grid-template-columns:1fr}section{padding:30px 0}}
+</style>
+</head>
+<body>
+<div class="demo"><a href="index.html#planos-site">← Voltar aos planos</a><span id="tag"></span></div>
+<div id="site"></div>
+<p id="aviso" role="status" style="text-align:center;font-weight:700"></p>
+<p style="text-align:center;font-size:13px"><a href="politica-de-privacidade.html">Privacidade</a></p>
+<div class="cta"><span id="resumo"></span><a id="quero" target="_blank" rel="noopener">Quero um assim</a></div>
+<script>
+(function () {
+  var img = function (n, alt) { return '<div class="ph"><img src="assets/sites/' + n + '.webp" alt="' + alt + '" width="720" height="540"></div>'; };
+  var wa = function (t) { return '<button type="button" class="btn" data-demo>' + t + '</button>'; };
+  var cards = function (k, list) { return '<div class="cards">' + list.map(function (s, i) { return '<div>' + img(k + '-' + (i + 1), s[0]) + '<h3>' + s[0] + '</h3><p>' + s[1] + '</p></div>'; }).join('') + '</div>'; };
+  var visit = function (h) { return '<div class="two"><div class="box"><h3>Onde estamos</h3><p>Rua do Exemplo, 100<br>' + h + '</p>' + wa('Chamar no WhatsApp') + '</div><div class="map" role="img" aria-label="Mapa ilustrativo"></div></div>'; };
+  var gallery = function (k) { return '<div class="gal">' + [0, 1, 2, 3].map(function (i) { return img(k + '-' + i, 'Foto ' + (i + 1)); }).join('') + '</div>'; };
+  var hero = function (k, title, text, cta) { return '<div class="hero"><div><h1>' + title + '</h1><p>' + text + '</p>' + wa(cta) + '</div>' + img(k + '-0', title) + '</div>'; };
+
+  var oficina = [['Revisão', 'Óleo, filtros e itens de segurança.'], ['Motor', 'Diagnóstico explicado antes do reparo.'], ['Freios', 'Para rodar firme e sem barulho.']];
+  var clinica = [['Avaliação', 'Conversa e exame antes do plano.'], ['Alinhadores', 'Correção discreta, no seu ritmo.'], ['Exames', 'Imagens explicadas com calma.']];
+  var salao = [['Corte', 'Feito para o seu rosto e rotina.'], ['Coloração', 'Da cor natural à mudança completa.'], ['Tratamento', 'Hidratação dos fios.']];
+
+  var P = {
+    biosite: { nome: 'Biosite', preco: 'R$ 197', resumo: 'Uma página de links', neg: 'Forno & Trigo',
+      css: { bg: '#FFF4E3', fg: '#3B2413', c: '#B4531F', on: '#fff', box: '#fff', r: '99px', r2: '20px', f: 'Figtree,sans-serif', h: "'Young Serif',serif" },
+      bio: '<div class="bio">' + img('padaria-1', 'Croissant') + '<h1>Forno &amp; Trigo</h1><p>Padaria artesanal. Encomendas pelo WhatsApp.</p>' + wa('Pedir pelo WhatsApp') +
+        ['Instagram', 'Como chegar', 'Cardápio de hoje'].map(function (t) { return '<button type="button" class="btn line" data-demo>' + t + '</button>'; }).join('') + '<p>Todos os dias, 6h às 20h</p></div>' }
+  };
+
+  var q = new URLSearchParams(location.search).get('p');
+  var p = P.hasOwnProperty(q) ? P[q] : P.biosite;
+  for (var k in p.css) document.documentElement.style.setProperty('--' + k, p.css[k]);
+  document.title = 'Exemplo do plano ' + p.nome + ' | Flateka';
+  document.getElementById('tag').textContent = 'Exemplo fictício do plano ' + p.nome;
+  document.getElementById('resumo').textContent = p.nome + ', ' + p.preco + ': ' + p.resumo;
+  document.getElementById('quero').href = 'https://wa.me/5521971775223?text=' + encodeURIComponent('Olá, vi o exemplo e quero o plano ' + p.nome + ' (' + p.preco + ').');
+
+  var site = document.getElementById('site'), aviso = document.getElementById('aviso');
+  if (p.bio) site.innerHTML = p.bio;
+  else {
+    var names = Object.keys(p.pages);
+    site.innerHTML = '<header class="w top"><b>' + p.neg + '</b>' + (names.length > 1 ? '<nav aria-label="Páginas do exemplo">' + names.map(function (n) { return '<button type="button">' + n + '</button>'; }).join('') + '</nav>' : '') + '</header><main class="w"></main><footer class="w">' + p.neg + ' · Exemplo fictício</footer>';
+    var main = site.querySelector('main'), tabs = [].slice.call(site.querySelectorAll('nav button'));
+    var show = function (i) { main.innerHTML = '<section>' + p.pages[names[i]] + '</section>'; aviso.textContent = ''; tabs.forEach(function (t, j) { if (i === j) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); }); };
+    tabs.forEach(function (t, i) { t.onclick = function () { show(i); }; });
+    show(0);
+  }
+  var demo = function () { aviso.textContent = 'Isto é um exemplo: no seu site, este botão funciona de verdade.'; };
+  site.addEventListener('click', function (e) { if (e.target.closest('[data-demo]')) demo(); });
+  site.addEventListener('submit', function (e) { e.preventDefault(); demo(); });
+})();
+</script>
+<script src="assets/medir.js"></script>
+<script src="assets/fx.js?v=3" defer></script>
+</body>
+</html>

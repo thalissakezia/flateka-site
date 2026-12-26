@@ -3,16 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Flateka — consultoria digital para pequenas empresas</title>
-<meta name="description" content="Diagnóstico digital, placas NFC/QR, atendimento automático, agenda online, dashboards e sites para pequenas e médias empresas.">
+<title>Criação de sites para pequenas empresas — Flateka</title>
+<meta name="description" content="Sites feitos para o seu negócio, que funcionam no celular e levam o cliente ao seu WhatsApp. A partir de R$ 450.">
 <meta name="google-site-verification" content="CHTqB9pxIr2rhGSFA4N8E6ElHCNSY_oTZ6l135vBB5c" />
 <link rel="icon" href="assets/logo-icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Barlow+Condensed:wght@500;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=15">
+<link rel="stylesheet" href="assets/home.css?v=16">
 <link rel="canonical" href="https://flateka.web.app/">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Flateka">
-<meta property="og:title" content="Flateka — consultoria digital para pequenas empresas"><meta property="og:description" content="Diagnóstico digital, placas NFC/QR, atendimento automático, agenda online, dashboards e sites para pequenas e médias empresas.">
+<meta property="og:title" content="Criação de sites para pequenas empresas — Flateka"><meta property="og:description" content="Sites feitos para o seu negócio, que funcionam no celular e levam o cliente ao seu WhatsApp. A partir de R$ 450.">
 <meta property="og:url" content="https://flateka.web.app/"><meta property="og:image" content="https://flateka.web.app/assets/og-flateka.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Flateka", "url": "https://flateka.web.app/", "logo": "https://flateka.web.app/assets/logo-flateka.png", "image": "https://flateka.web.app/assets/logo-flateka.png", "telephone": "+55 21 97177-5223", "email": "flateka.com@gmail.com", "description": "Diagnóstico digital, placas NFC/QR, atendimento automático, agenda online, dashboards e sites para pequenas e médias empresas.", "areaServed": "BR"}</script>
@@ -22,241 +24,141 @@
 <header id="top"></header>
 <main id="conteudo">
 
-<section class="hero">
+<section class="h-site">
   <div class="wrap">
     <div class="hero-in">
-      <h1>Sua empresa organizada por dentro e <span class="grad">bem vista por fora.</span></h1>
-      <p class="lead">Comece pelo Raio-X: em 48 horas você recebe uma nota de 0 a 100 para a sua empresa e as 3 melhorias que dão retorno mais rápido.</p>
+      <h1>Seu cliente procurou. <span class="grad">Seu site responde.</span></h1>
+      <p class="lead">Criamos o site da sua empresa com o seu jeito, rápido no celular e com o WhatsApp a um toque.</p>
       <div class="actions">
-        <a class="btn primary" href="https://wa.me/5521971775223?text=Ol%C3%A1%2C%20quero%20o%20Raio-X%20da%20minha%20empresa." target="_blank" rel="noopener">Pedir meu Raio-X</a>
-        <a class="btn ghost" href="exemplo-raiox.html">Ver um Raio-X de exemplo</a>
+        <a class="btn primary magnet" data-wa="Olá, quero um site para a minha empresa." href="#" target="_blank" rel="noopener">Quero meu site</a>
+        <a class="btn ghost magnet" href="#modelos">Ver exemplos</a>
       </div>
-      <div class="stats">
-        <div><b><span data-count="48">48</span>h</b><span>para entregar o Raio-X</span></div>
-        <div><b>R$ 197</b><span>valor do Raio-X, pagamento único</span></div>
-      </div>
+      <p class="h-note">Biosite por R$ 197 e sites a partir de R$ 450. A primeira conversa é gratuita e sem compromisso.</p>
     </div>
-
-    <div class="stack" aria-label="Prévia de um painel de exemplo">
-      <div class="orb" aria-hidden="true"></div>
-      <div class="glass c1">
-        <span class="tag">Vendas da semana</span>
-        <div class="kpi">R$ 32,8 mil <span class="small muted" style="font-weight:600">+12%</span></div>
-        <div class="spark" aria-hidden="true">
-          <i style="--h:34%"></i><i style="--h:46%"></i><i style="--h:42%"></i><i style="--h:58%"></i><i style="--h:54%"></i><i style="--h:68%"></i><i style="--h:64%"></i><i style="--h:80%"></i><i style="--h:100%"></i>
-        </div>
-        <p class="small muted" style="margin-top:12px">Projeto demonstrativo · dados fictícios</p>
+    <div class="stage3d" id="hero-stage">
+      <div class="browser tilt" data-tilt>
+        <div class="bar-top" aria-hidden="true"><i></i><i></i><i></i><span id="hero-url">exemplo</span></div>
+        <div class="screen" id="hero-screen" aria-hidden="true"></div>
       </div>
-      <div class="c2">
-        <span class="tag" style="color:#FF9A4D">Raio-X digital</span>
-        <div class="kpi" style="margin:4px 0">62 <span class="small" style="font-weight:600;color:#BFC2C8">de 100</span></div>
-        <p class="small" style="color:#BFC2C8">3 oportunidades rápidas identificadas</p>
-      </div>
-      <div class="glass c3">
-        <span class="tag">Atendimento</span>
-        <div class="kpi">42 s</div>
-        <p class="small muted">tempo médio de resposta</p>
-      </div>
+      <div class="mob" aria-hidden="true"><div class="screen" id="hero-phone"></div></div>
+      <div class="chips" id="hero-chips" role="group" aria-label="Ver exemplo por tipo de negócio"><button type="button" data-v="salao" aria-pressed="true">Salão</button><button type="button" data-v="oficina" aria-pressed="false">Oficina</button><button type="button" data-v="clinica" aria-pressed="false">Clínica</button><button type="button" data-v="padaria" aria-pressed="false">Padaria</button></div>
     </div>
   </div>
 </section>
 
-
-<section class="sec">
-  <div class="wrap center" style="gap:36px">
-    <h2 style="max-width:14em">O que faz sentido para o seu negócio?</h2>
-    <div class="tabs" role="tablist" aria-label="Seu perfil" id="perfil">
-      <button class="tab" role="tab" aria-selected="true" data-k="loja">Lojas e estabelecimentos comerciais</button>
-      <button class="tab" role="tab" aria-selected="false" data-k="saude">Estúdios e consultórios</button>
-      <button class="tab" role="tab" aria-selected="false" data-k="maior">Empresas e organizações</button>
-    </div>
-    <div class="seg-dd" id="seg-dd">
-      <span class="seg-dd-l" id="seg-dd-l">Seu tipo de negócio</span>
-      <button type="button" class="seg-dd-btn" id="seg-btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="seg-dd-l seg-cur"><span id="seg-cur">Lojas e estabelecimentos comerciais</span><svg class="seg-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <ul class="seg-dd-list" id="seg-list" role="listbox" aria-labelledby="seg-dd-l" hidden><li role="option" tabindex="-1" data-k="loja" aria-selected="false"><span class="seg-chk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Lojas e estabelecimentos comerciais</li><li role="option" tabindex="-1" data-k="saude" aria-selected="false"><span class="seg-chk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Estúdios e consultórios</li><li role="option" tabindex="-1" data-k="maior" aria-selected="false"><span class="seg-chk"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Empresas e organizações</li></ul>
-    </div>
-    <ul class="grid" id="perfil-cards" style="list-style:none;margin:0;padding:0;width:100%;text-align:left" aria-live="polite"></ul>
-    <a href="servicos.html" style="font-weight:700">Ver todos os serviços em detalhe</a>
-  </div>
-</section>
-
-<section class="sec" style="padding-top:0">
-  <div class="wrap" style="max-width:900px">
-    <div class="quiz reveal" id="quiz" aria-live="polite"></div>
-  </div>
-</section>
-
-<section class="sec" style="padding-top:0">
+<section class="sec soft" id="modelos">
   <div class="wrap">
-    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px">
-      <h2>Exemplos de entrega</h2>
-      <div class="arrows">
-        <button class="arrow" id="prev" aria-label="Ver exemplos anteriores"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-        <button class="arrow" id="next" aria-label="Ver mais exemplos"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    <div class="center"><h2>Escolha um negócio parecido com o seu</h2><p class="lead">Passe o mouse ou toque em um exemplo para percorrer a página. Agendamento, calendário e acompanhamento são demonstrações, combinadas à parte.</p></div>
+    <div class="gallery">
+<figure class="shotbox reveal" tabindex="0"><div class="browser tilt" data-tilt><div class="bar-top" aria-hidden="true"><i></i><i></i><i></i><span>exemplo · salão</span></div><div class="screen" data-mini="salao" aria-hidden="true"></div></div><figcaption>Salão de beleza<span>Exemplo fictício</span></figcaption></figure>
+<figure class="shotbox reveal" tabindex="0"><div class="browser tilt" data-tilt><div class="bar-top" aria-hidden="true"><i></i><i></i><i></i><span>exemplo · oficina</span></div><div class="screen" data-mini="oficina" aria-hidden="true"></div></div><figcaption>Oficina mecânica<span>Exemplo fictício</span></figcaption></figure>
+<figure class="shotbox reveal" tabindex="0"><div class="browser tilt" data-tilt><div class="bar-top" aria-hidden="true"><i></i><i></i><i></i><span>exemplo · clínica</span></div><div class="screen" data-mini="clinica" aria-hidden="true"></div></div><figcaption>Clínica<span>Exemplo fictício</span></figcaption></figure>
+<figure class="shotbox reveal" tabindex="0"><div class="browser tilt" data-tilt><div class="bar-top" aria-hidden="true"><i></i><i></i><i></i><span>exemplo · padaria</span></div><div class="screen" data-mini="padaria" aria-hidden="true"></div></div><figcaption>Padaria<span>Exemplo fictício</span></figcaption></figure>
+    </div>
+    <div class="real">
+      <a class="btn ghost" href="exemplo-site-hikar.html">Navegar num site real</a>
+      <a class="btn ghost" href="exemplo-site-salao.html">Abrir o exemplo completo de salão</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="encontra">
+  <div class="wrap">
+    <div class="center"><h2>O que o seu cliente encontra</h2><p class="lead">Tudo o que ele precisa para decidir, num lugar só.</p></div>
+    <div class="bento">
+      <article class="card spot b-wide"><span class="ic" data-ic="chat"></span><h3>WhatsApp em um toque</h3><p class="muted">Ele lê, gosta e já chama você, sem copiar número.</p></article>
+      <article class="card spot"><span class="ic" data-ic="tool"></span><h3>Seus serviços</h3><p class="muted">O que você faz, explicado com clareza.</p></article>
+      <article class="card spot"><span class="ic" data-ic="pin"></span><h3>Onde e quando</h3><p class="muted">Endereço, mapa e horários.</p></article>
+      <article class="card spot b-wide"><span class="ic" data-ic="star"></span><h3>Suas fotos e sua marca</h3><p class="muted">O cliente vê o seu trabalho antes de falar com você.</p></article>
+    </div>
+    <figure class="compare reveal">
+      <div class="cmp" id="cmp">
+        <div class="cmp-site" aria-hidden="true"><b>Studio Lume</b><img src="assets/sites/salao-0.webp" alt="" width="720" height="540" loading="lazy"><span>Serviços</span><span>Mapa e horários</span><em>Chamar no WhatsApp</em></div>
+        <div class="cmp-social" aria-hidden="true"><b>@studiolume</b><div><img src="assets/sites/salao-0.webp" alt="" width="720" height="540" loading="lazy"><img src="assets/sites/salao-1.webp" alt="" width="720" height="540" loading="lazy"><img src="assets/sites/salao-2.webp" alt="" width="720" height="540" loading="lazy"><img src="assets/sites/salao-3.webp" alt="" width="720" height="540" loading="lazy"><img src="assets/sites/salao-2.webp" alt="" width="720" height="540" loading="lazy"><img src="assets/sites/salao-1.webp" alt="" width="720" height="540" loading="lazy"></div><span>Preço? Horário? Onde fica?</span></div>
+        <input type="range" id="cmp-range" min="0" max="100" value="50" aria-label="Comparar só rede social com um site">
       </div>
+      <figcaption>Arraste para comparar: só rede social e com site. Exemplo fictício.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec soft" id="como">
+  <div class="wrap" style="max-width:820px">
+    <div class="center"><h2>Do primeiro oi ao site no ar</h2></div>
+    <ol class="line" id="line">
+      <li><h3>Conversa</h3><p><b>Você envia:</b> o que a empresa faz e o que o site precisa resolver.</p><p><b>Você recebe:</b> a opção indicada e o valor, antes de começar.</p></li>
+      <li><h3>Criação</h3><p><b>Você envia:</b> logo, fotos, serviços e horários.</p><p><b>Você recebe:</b> o site desenhado com a sua marca, para ver e pedir ajustes.</p></li>
+      <li><h3>No ar</h3><p><b>Você envia:</b> a sua aprovação.</p><p><b>Você recebe:</b> o link publicado, conferido no computador e no celular.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="planos-site">
+  <div class="wrap">
+    <div class="center"><h2>Quanto custa o seu site</h2><p class="lead">Todos funcionam no celular e têm botão de WhatsApp.</p></div>
+    <div class="plans" style="margin-top:36px">
+<article class="plan"><div><h3>Biosite</h3><p class="muted">Seus links num só lugar</p></div><p class="amount">R$ 197</p><ul class="ticks"><li>Página de links</li><li>Botão de WhatsApp e Instagram</li><li>Endereço e mapa em um toque</li><li>Sua logo ou foto</li><li>Endereço gratuito. Seu .com.br é opcional</li></ul><a class="btn ghost" data-wa="Olá, quero o Biosite (R$ 197) da Flateka." href="#" target="_blank" rel="noopener">Quero o Biosite</a><a href="exemplo-plano.html?p=biosite" style="text-align:center;font-weight:700;color:inherit;min-height:32px">Ver exemplo do Biosite</a></article>
+<article class="plan"><div><h3>Essencial</h3><p class="muted">Para começar a aparecer</p></div><p class="amount">R$ 450</p><ul class="ticks"><li>1 página</li><li>Botão de WhatsApp e link do Instagram</li><li>Serviços e contato</li><li>Botões de WhatsApp com a mensagem já escrita</li><li>Suas cores, seu logo e suas fotos</li><li>Endereço gratuito. Seu .com.br é opcional</li></ul><a class="btn ghost" data-wa="Olá, quero o site Essencial (R$ 450) da Flateka." href="#" target="_blank" rel="noopener">Quero o Essencial</a><a href="exemplo-essencial.html" style="text-align:center;font-weight:700;color:inherit;min-height:32px">Ver exemplo do Essencial</a></article>
+<article class="plan rec"><span class="badge">Mais indicado</span><div><h3>Profissional</h3><p class="muted">Para passar mais confiança</p></div><p class="amount">R$ 797</p><ul class="ticks"><li>Tudo do Essencial</li><li>Até 4 páginas</li><li>Configuração do domínio .com ou .com.br inclusa; registro pago à parte</li><li>Galeria de fotos</li><li>Mapa e horários</li><li>Selo “Aberto agora” conforme o seu horário</li><li>Pronto para o Google encontrar (posição não garantida)</li></ul><a class="btn primary" data-wa="Olá, quero o site Profissional (R$ 797) da Flateka." href="#" target="_blank" rel="noopener">Quero o Profissional</a><a href="exemplo-profissional.html" style="text-align:center;font-weight:700;color:inherit;min-height:32px">Ver exemplo do Profissional</a></article>
+<article class="plan"><div><h3>Completo</h3><p class="muted">Para quem quer crescer</p></div><p class="amount">R$ 1.297</p><ul class="ticks"><li>Tudo do Profissional</li><li>Até 7 páginas</li><li>Formulário de contato</li><li>Textos das páginas escritos por nós</li><li>Veja quantos visitaram e chamaram</li><li>Perfil da empresa no Google</li></ul><a class="btn ghost" data-wa="Olá, quero o site Completo (R$ 1.297) da Flateka." href="#" target="_blank" rel="noopener">Quero o Completo</a><a href="exemplo-completo.html" style="text-align:center;font-weight:700;color:inherit;min-height:32px">Ver exemplo do Completo</a></article>
     </div>
-    <div class="carousel" id="carousel" tabindex="0" aria-label="Exemplos de entrega">
-      <div class="track">
-        <a class="slide" href="exemplo-dashboard.html"><div class="thumb img"><em>Dados</em><img src="assets/cards/dashboard.webp" alt="Pessoa analisando um painel de vendas em um monitor" width="1254" height="1254" loading="lazy"></div><div class="body"><b>Dashboard de vendas</b><span class="muted small">Painel que se atualiza sozinho todo dia.</span><span class="slide-btn">Ver exemplo →</span></div></a>
-        <a class="slide" href="exemplo-raiox.html"><div class="thumb img"><em>Diagnóstico</em><img src="assets/cards/raiox.webp" alt="Pessoa analisando um relatório Raio-X com lupa" width="1254" height="1254" loading="lazy"></div><div class="body"><b>Relatório de Raio-X</b><span class="muted small">Comparação com concorrentes e 3 oportunidades.</span><span class="slide-btn">Ver exemplo →</span></div></a>
-        <a class="slide" href="exemplo-whatsapp.html"><div class="thumb img"><em>Atendimento</em><img src="assets/cards/atendimento.webp" alt="Mão segurando um celular com conversa de atendimento automático" width="1254" height="1254" loading="lazy"></div><div class="body"><b>Atendimento automático</b><span class="muted small">Conversa no WhatsApp que marca horário.</span><span class="slide-btn">Ver exemplo →</span></div></a>
-        <a class="slide" href="exemplo-placa.html"><div class="thumb img"><em>Presença</em><img src="assets/cards/presenca.webp" alt="Plaquinha NFC no balcão com celular se aproximando, estrelas e localização" width="1254" height="1254" loading="lazy"></div><div class="body"><b>Plaquinha NFC e QR</b><span class="muted small">Leva o cliente direto para a avaliação.</span><span class="slide-btn">Ver exemplo →</span></div></a>
-        <a class="slide" href="exemplo-site-hikar.html"><div class="thumb img"><em>Site</em><img src="assets/cards/site.webp" alt="Site de salão de beleza em um notebook e em um celular" width="1254" height="1254" loading="lazy"></div><div class="body"><b>Site para salão</b><span class="muted small">Serviços, preços e agenda num lugar só.</span><span class="slide-btn">Ver exemplo →</span></div></a>
-      </div>
+    <p class="center muted" style="margin-top:28px">Registro do domínio pago à parte. Agendamento, loja virtual, cartaz com QR Code para o balcão e outros extras são combinados pelo WhatsApp.</p>
+    <div class="center" style="margin-top:12px"><a class="btn ghost" data-wa="Olá, quero um site com itens extras. Quero personalizar." href="#" target="_blank" rel="noopener">Ajustar meu pedido</a></div>
+  </div>
+</section>
+
+<section class="sec soft" id="outros-servicos">
+  <div class="wrap">
+    <div class="center"><h2>Também fazemos</h2><p class="lead">O site é o nosso carro-chefe. Estes outros serviços ajudam no atendimento e na organização da empresa.</p></div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));grid-auto-rows:1fr;margin-top:36px">
+      <article class="card" style="gap:10px;padding:22px"><h3>Raio-X digital</h3><p class="muted">Um diagnóstico de como a sua empresa aparece na internet.</p><ul class="ticks"><li>Nota de 0 a 100</li><li>Comparação com 2 concorrentes</li><li>As 3 melhorias prioritárias</li></ul><p style="margin-top:auto;font-weight:700">R$ 197</p><a class="btn ghost sm" href="servicos.html#raio-x" aria-label="Saber mais sobre Raio-X digital" style="align-self:flex-start">Saber mais</a></article>
+      <article class="card" style="gap:10px;padding:22px"><h3>Placas de avaliação</h3><p class="muted">Uma plaquinha no balcão que leva o cliente a avaliar você.</p><ul class="ticks"><li>Arte com a sua marca</li><li>O cliente aponta a câmera ou encosta o celular</li><li>Troca de destino sem custo</li></ul><p style="margin-top:auto;font-weight:700">a partir de R$ 60 por placa</p><a class="btn ghost sm" href="servicos.html#placas" aria-label="Saber mais sobre Placas de avaliação" style="align-self:flex-start">Saber mais</a></article>
+      <article class="card" style="gap:10px;padding:22px"><h3>Atendimento automático</h3><p class="muted">Respostas automáticas no WhatsApp e no Instagram, a qualquer hora.</p><ul class="ticks"><li>Mensagens num só lugar</li><li>Respostas com os dados do seu negócio</li><li>Passa para uma pessoa quando precisa</li></ul><p style="margin-top:auto;font-weight:700">R$ 250 por mês + instalação a partir de R$ 800</p><a class="btn ghost sm" href="servicos.html#atendimento" aria-label="Saber mais sobre Atendimento automático" style="align-self:flex-start">Saber mais</a></article>
+      <article class="card" style="gap:10px;padding:22px"><h3>Agenda online</h3><p class="muted">O cliente marca o próprio horário pela internet.</p><ul class="ticks"><li>Link para o Instagram e o site</li><li>Lembrete automático</li><li>Lista de espera para encaixes</li></ul><p style="margin-top:auto;font-weight:700">No plano Atendimento: R$ 250 por mês + instalação a partir de R$ 800</p><a class="btn ghost sm" href="servicos.html#agenda" aria-label="Saber mais sobre Agenda online" style="align-self:flex-start">Saber mais</a></article>
+      <article class="card" style="gap:10px;padding:22px"><h3>Painel de resultados</h3><p class="muted">Os números da empresa numa tela só, também no celular.</p><ul class="ticks"><li>Os indicadores que importam para você</li><li>Atualização automática</li><li>Treinamento para usar</li></ul><p style="margin-top:auto;font-weight:700">a partir de R$ 500</p><a class="btn ghost sm" href="servicos.html#dashboard" aria-label="Saber mais sobre Painel de resultados" style="align-self:flex-start">Saber mais</a></article>
+      <article class="card" style="gap:10px;padding:22px"><h3>Gestão completa</h3><p class="muted">Atendimento, retorno de clientes e números num só plano.</p><ul class="ticks"><li>Tudo do atendimento automático e da agenda</li><li>Promoções e mensagens de aniversário</li><li>Resumo diário e painel mensal</li></ul><p style="margin-top:auto;font-weight:700">R$ 500 por mês + instalação a partir de R$ 1.500</p><a class="btn ghost sm" href="servicos.html#gestao" aria-label="Saber mais sobre Gestão completa" style="align-self:flex-start">Saber mais</a></article>
     </div>
   </div>
 </section>
 
-<section class="sec" style="background:#fff">
-  <div class="wrap calc reveal">
-    <div style="display:flex;flex-direction:column;gap:28px">
-      <h2>Quanto custa responder tudo à mão?</h2>
-      <p class="lead">Mexa nos valores com os números da sua empresa e veja quanto o atendimento manual custa hoje.</p>
-      <label class="field"><span><span>Mensagens por dia</span><strong id="v-msgs">80</strong></span><input type="range" id="msgs" min="10" max="300" step="10" value="80"></label>
-      <label class="field"><span><span>Minutos por mensagem</span><strong id="v-mins">3 min</strong></span><input type="range" id="mins" min="1" max="10" step="1" value="3"></label>
-      <label class="field"><span><span>Valor da hora de quem atende</span><strong id="v-rate">R$ 25</strong></span><input type="range" id="rate" min="10" max="100" step="5" value="25"></label>
-    </div>
-    <div class="result" aria-live="polite">
-      <p class="tag">O que a sua empresa gasta hoje, por mês</p>
-      <p class="big" id="cost">R$ 0</p>
-      <p style="font-size:18px">em <b id="hours">0</b> horas da equipe só respondendo mensagens.</p>
-      <p class="small muted">Este é o custo do atendimento manual na sua empresa, não o preço da Flateka. Os planos de atendimento automático começam em R$ 250 por mês.</p>
-      <a class="btn primary" href="planos.html" style="align-self:flex-start;margin-top:8px">Ver como automatizar</a>
+<section class="sec" id="combinado">
+  <div class="wrap">
+    <div class="center"><h2>Combinado antes de começar</h2></div>
+    <div class="deal">
+      <article class="card spot"><h3>Valor fechado</h3><p class="muted">Você sabe quanto vai pagar antes de a criação começar.</p></article>
+      <article class="card spot"><h3>Extras à parte</h3><p class="muted">Domínio, agendamento e loja virtual são orçados separados.</p></article>
+      <article class="card spot"><h3>Prazo</h3><p class="muted">Entrega em até 2 semanas.</p></article>
+      <article class="card spot"><h3>Ajustes</h3><p class="muted">2 rodadas de ajustes inclusas.</p></article>
+      <article class="card spot"><h3>Depois de no ar</h3><p class="muted">Manutenção mensal opcional, a combinar.</p></article>
+      <article class="card spot"><h3>Tudo online</h3><p class="muted">Atendemos todas as regiões, pelo WhatsApp.</p></article>
     </div>
   </div>
 </section>
 
-<section class="sec dark-sec" id="sobre">
-  <div class="wrap cols reveal">
-    <div style="display:flex;flex-direction:column;gap:22px;max-width:30em">
-      <span class="eyebrow">Como trabalhamos</span>
-      <h2>Um parceiro que entende a rotina de quem toca o negócio.</h2>
-      <p class="lead muted">Atendimento próximo, linguagem clara e decisões baseadas nos dados da sua empresa.</p>
-    </div>
-    <ul class="steps">
-      <li><span class="ic" data-ic="search"></span><div><h3>Diagnóstico</h3><p class="muted">Olhamos como a sua empresa aparece e atende hoje, e apontamos o que dá retorno mais rápido.</p></div></li>
-      <li><span class="ic" data-ic="tool"></span><div><h3>Implantação</h3><p class="muted">Colocamos as soluções para funcionar e ensinamos a sua equipe a usar, sem termos difíceis.</p></div></li>
-      <li><span class="ic" data-ic="up"></span><div><h3>Acompanhamento</h3><p class="muted">Medimos os resultados e ajustamos o que for preciso, com relatórios fáceis de ler.</p></div></li>
-    </ul>
+<section class="sec soft">
+  <div class="wrap faq" style="max-width:760px">
+    <h2>Antes de chamar, tire suas dúvidas</h2>
+    <details><summary>Quanto custa?</summary><p>Há quatro opções: Biosite (R$ 197), Essencial (R$ 450), Profissional (R$ 797) e Completo (R$ 1.297). Extras são orçados à parte. O valor final é fechado depois da conversa, antes de começar.</p></details>
+    <details><summary>O que é domínio?</summary><p>É o endereço do seu site, como suaempresa.com.br. O registro é pago à parte. Sem ele, o site usa um endereço gratuito.</p></details>
+    <details><summary>Preciso ter CNPJ?</summary><p>Não. Atendemos empresas, MEI e profissionais autônomos.</p></details>
+    <details><summary>Vocês atendem a minha região?</summary><p>Sim. O atendimento é online, em todas as regiões.</p></details>
   </div>
 </section>
 
-<section class="sec">
-  <div class="wrap center reveal" style="max-width:720px">
-    <h2>Vamos olhar a sua empresa juntos?</h2>
-    <p class="lead">Uma conversa de 30 minutos, sem compromisso. Você sai com as três melhorias mais rápidas para o seu negócio.</p>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:8px">
-      <a class="btn primary" data-wa="Olá, vim pelo site da Flateka e quero conversar sobre a minha empresa." href="#">Conversar pelo WhatsApp</a>
-    </div>
+<section class="sec final" id="sobre">
+  <div class="wrap center reveal" style="max-width:760px">
+    <h2>Vamos colocar sua empresa no ar?</h2>
+    <p class="lead">Chame no WhatsApp e conte como é o seu negócio.</p>
+    <a class="btn primary magnet" data-wa="Olá, quero um site para a minha empresa." href="#" target="_blank" rel="noopener">Falar sobre meu site</a>
+    <p class="h-note">Precisa de mais que um site? Veja os <a href="servicos.html" style="color:#FF9A4D">outros serviços</a>.</p>
   </div>
 </section>
 </main>
 <footer id="foot"></footer>
 
-<script src="assets/app.js?v=6"></script>
-<script>
-(function () {
-  document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = FX.WA(a.dataset.wa); });
-
-  /* serviços por perfil */
-  var S = {
-    loja: [['search','Raio-X digital','Nota da sua presença no Google, no Instagram e no site, com as três melhorias mais rápidas.','a partir de R$ 197'],
-           ['nfc','Placas de avaliação','O cliente encosta o celular na placa do balcão e cai direto na sua avaliação do Google.','a partir de R$ 60 por placa'],
-           ['chat','Atendimento automático','WhatsApp e Instagram respondendo preço, horário e estoque a qualquer hora.','a partir de R$ 250 por mês']],
-    saude: [['cal','Agenda online','Clientes marcam e remarcam sozinhos, com lembrete no WhatsApp para reduzir faltas.','no plano Atendimento, a partir de R$ 250 por mês'],
-            ['chat','Atendimento automático','Respostas para as perguntas de sempre e a conversa passa para você quando precisa.','a partir de R$ 250 por mês'],
-            ['nfc','Placas de avaliação','Pedido de avaliação na hora certa, logo depois do atendimento.','a partir de R$ 60 por placa']],
-    maior: [['chart','Dashboards em Power BI','Vendas, atendimento e metas num painel atualizado, para decidir com dados.','a partir de R$ 500'],
-            ['up','Raio-X digital trimestral','Acompanhamento da presença online a cada três meses, com comparação com concorrentes.','R$ 150 por trimestre'],
-            ['sync','Automação de rotinas','Relatórios, cobranças e cadastros que hoje são feitos à mão passam a rodar sozinhos.','no plano Gestão completa, a partir de R$ 500 por mês']]
-  };
-  var box = document.getElementById('perfil-cards'), tabs = document.querySelectorAll('#perfil .tab');
-  var dd = document.getElementById('seg-dd'), ddBtn = document.getElementById('seg-btn'), ddList = document.getElementById('seg-list'), ddCur = document.getElementById('seg-cur'), ddOpts = ddList.querySelectorAll('[role=option]');
-  function ddOpen(o) { ddList.hidden = !o; ddBtn.setAttribute('aria-expanded', o); dd.classList.toggle('open', o); }
-  ddBtn.addEventListener('click', function () { var o = ddList.hidden; ddOpen(o); if (o) (ddList.querySelector('[aria-selected=true]') || ddOpts[0]).focus(); });
-  ddBtn.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown') { e.preventDefault(); ddOpen(true); (ddList.querySelector('[aria-selected=true]') || ddOpts[0]).focus(); } });
-  ddOpts.forEach(function (li, i) {
-    li.addEventListener('click', function () { showProfile(li.dataset.k); ddOpen(false); ddBtn.focus(); });
-    li.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); li.click(); }
-      else if (e.key === 'ArrowDown') { e.preventDefault(); ddOpts[(i + 1) % ddOpts.length].focus(); }
-      else if (e.key === 'ArrowUp') { e.preventDefault(); ddOpts[(i + ddOpts.length - 1) % ddOpts.length].focus(); }
-      else if (e.key === 'Escape') { ddOpen(false); ddBtn.focus(); }
-    });
-  });
-  document.addEventListener('click', function (e) { if (!dd.contains(e.target)) ddOpen(false); });
-  function showProfile(k) {
-    box.innerHTML = S[k].map(function (s) {
-      return '<li class="card spot"><span class="ic">' + FX.svg(FX.ICONS[s[0]]) + '</span><h3>' + s[1] + '</h3><p class="muted">' + s[2] + '</p><p class="price">' + s[3] + '</p></li>';
-    }).join('');
-    tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.k === k); });
-    ddOpts.forEach(function (li) { var on = li.dataset.k === k; li.setAttribute('aria-selected', on); if (on) ddCur.textContent = li.textContent; });
-  }
-  tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { showProfile(t.dataset.k); });
-    t.addEventListener('keydown', function (e) {
-      var n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!n) return;
-      var o = tabs[(i + n + tabs.length) % tabs.length]; o.focus(); showProfile(o.dataset.k);
-    });
-  });
-  showProfile('loja');
-
-  /* teste rápido */
-  var Q = [
-    ['q1', 'Seus clientes encontram você no Google?', [['sim', 'Sim, e com boas avaliações'], ['pouco', 'Aparece, mas com poucas avaliações'], ['nao', 'Não sei dizer']]],
-    ['q2', 'Quanto tempo você leva para responder no WhatsApp?', [['rapido', 'Poucos minutos'], ['horas', 'Algumas horas'], ['dia', 'Às vezes só no outro dia']]],
-    ['q3', 'Você acompanha vendas e resultados em números?', [['sim', 'Sim, toda semana'], ['planilha', 'Numa planilha, quando dá'], ['nao', 'Não acompanho']]]
-  ], A = {}, step = 0, quiz = document.getElementById('quiz');
-  var QI = {
-    'Raio-X': ['raiox.jpg', 1080, 810, 'Painel com indicadores de visibilidade local no Google'],
-    'Presença': ['presenca.jpg', 1080, 810, 'Plaquinha de avaliação do Google com celular se aproximando'],
-    'Atendimento': ['atendimento.jpg', 986, 554, 'Atendente em um computador com conversa de WhatsApp na tela'],
-    'Gestão completa': ['gestao.jpg', 1080, 810, 'Duas pessoas analisando um painel de resultados no monitor']
-  };
-  function result() {
-    var plan = 'Raio-X', text = 'Comece entendendo onde a sua empresa está. Em 48 horas você recebe a nota e as 3 melhorias mais rápidas.';
-    if (A.q3 === 'nao' && A.q2 !== 'rapido') { plan = 'Gestão completa'; text = 'Atendimento lento e sem números para acompanhar: vale organizar tudo de uma vez, com automação e um painel para decidir.'; }
-    else if (A.q2 !== 'rapido') { plan = 'Atendimento'; text = 'O maior ganho agora é responder rápido. Cliente que espera costuma comprar do concorrente.'; }
-    else if (A.q1 !== 'sim') { plan = 'Presença'; text = 'Você atende bem, mas pouca gente vê. Placas de avaliação e um perfil caprichado no Google resolvem isso.'; }
-    return [plan, text];
-  }
-  function renderQuiz() {
-    var done = step >= 3, h = '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px"><span class="tag" style="color:#FF9A4D">Teste rápido · menos de 1 minuto</span><span class="small" style="color:#BFC2C8">' + (done ? 'Resultado' : 'Pergunta ' + (step + 1) + ' de 3') + '</span></div>' +
-      '<div class="bar" aria-hidden="true"><i style="width:' + (done ? 100 : step / 3 * 100 + 8) + '%"></i></div>';
-    if (!done) {
-      var q = Q[step];
-      h += '<h2 style="color:#fff;font-size:clamp(24px,3.4vw,34px)">' + q[1] + '</h2><div class="opts">' + q[2].map(function (o, i) { return '<button class="opt" data-v="' + o[0] + '"><b>' + 'ABC'[i] + '</b>' + o[1] + '</button>'; }).join('') + '</div>' +
-        (step ? '<button class="link-btn" id="back">← Voltar</button>' : '');
-    } else {
-      var r = result(), im = QI[r[0]];
-      h += '<div class="res"><div class="res-left"><span class="res-plan">' + r[0] + '</span><figure class="res-img"><img src="assets/quiz/' + im[0] + '" width="' + im[1] + '" height="' + im[2] + '" alt="' + im[3] + '"></figure></div>' +
-        '<div class="res-right"><h3 class="res-lbl">O melhor começo para a sua empresa é o plano ' + r[0] + '</h3><p class="res-desc">' + r[1] + '</p>' +
-        '<div class="res-btns"><a class="btn primary" href="' + FX.WA('Olá, fiz o teste no site da Flateka e o resultado foi o plano ' + r[0] + '.') + '">Falar sobre o plano ' + r[0] + '</a><a class="btn" style="border:1.5px solid #6B6F76;color:#fff" href="planos.html">Comparar todos os planos</a><button class="link-btn" id="again">Refazer o teste</button></div></div></div>';
-    }
-    quiz.innerHTML = h;
-    quiz.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { A[Q[step][0]] = b.dataset.v; step++; renderQuiz(); var f = quiz.querySelector('.opt, .btn'); f && f.focus(); }; });
-    var bk = document.getElementById('back'); if (bk) bk.onclick = function () { step--; renderQuiz(); };
-    var ag = document.getElementById('again'); if (ag) ag.onclick = function () { step = 0; A = {}; renderQuiz(); };
-  }
-  renderQuiz();
-
-  /* carrossel */
-  var car = document.getElementById('carousel');
-  document.getElementById('next').onclick = function () { car.scrollBy({ left: 360, behavior: 'smooth' }); };
-  document.getElementById('prev').onclick = function () { car.scrollBy({ left: -360, behavior: 'smooth' }); };
-
-  /* calculadora */
-  var m = document.getElementById('msgs'), n = document.getElementById('mins'), r = document.getElementById('rate');
-  function calc() {
-    var hrs = Math.round(m.value * n.value * 22 / 60);
-    document.getElementById('v-msgs').textContent = m.value;
-    document.getElementById('v-mins').textContent = n.value + ' min';
-    document.getElementById('v-rate').textContent = 'R$ ' + r.value;
-    document.getElementById('hours').textContent = hrs;
-    document.getElementById('cost').textContent = 'R$ ' + (hrs * r.value).toLocaleString('pt-BR');
-  }
-  [m, n, r].forEach(function (e) { e.addEventListener('input', calc); }); calc();
-})();
-</script>
+<script src="assets/app.js?v=15"></script>
+<script>document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = FX.WA(a.dataset.wa); });</script>
+<script src="assets/home.js?v=16"></script>
+<script src="assets/fx.js?v=3" defer></script>
 </body>
 </html>

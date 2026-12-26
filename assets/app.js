@@ -43,7 +43,7 @@
     foot.className = 'foot';
     var hi = 'Olá, vim pelo site da Flateka';
     foot.innerHTML = '<div class="wrap foot-grid">' +
-      '<div class="foot-brand"><img src="assets/logo-horizontal.png" alt="Flateka"><p>Consultoria digital para pequenas e médias empresas.</p></div>' +
+      '<div class="foot-brand"><img src="assets/logo-horizontal.png" alt="Flateka"><p>Sites e soluções digitais para pequenas e médias empresas.</p></div>' +
       '<nav aria-label="Institucional"><h2>Institucional</h2><a href="index.html#sobre">Sobre nós</a><a href="servicos.html">Nossos serviços</a><a href="contato.html">Contato</a></nav>' +
       '<div><h2>Contato</h2><a href="' + WA(hi) + '" target="_blank" rel="noopener">WhatsApp (21) 97177-5223</a><a href="mailto:' + MAIL + '">' + MAIL + '</a></div>' +
       '<nav aria-label="Informações legais"><h2>Informações legais</h2><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="politica-de-cookies.html">Política de Cookies</a><a href="termos-de-uso.html">Termos de Uso</a><a href="protecao-de-dados-lgpd.html">Proteção de Dados e LGPD</a></nav>' +

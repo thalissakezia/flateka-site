@@ -1,2 +1,5 @@
 build/__pycache__/
 .firebase/
+.claude/
+marketing/
+amostra-animacao.html

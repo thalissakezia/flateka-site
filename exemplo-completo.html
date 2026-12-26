@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clínica Clara: exemplo do plano Completo | Flateka</title>
+<link rel="icon" href="assets/logo-icone.png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#06272b;--teal:#0e7c86;--mint:#7fe3d0;--paper:#f3faf8;--ink:#0d2b2f;--r:28px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Figtree,sans-serif;overflow-x:hidden;padding-bottom:76px}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:400;line-height:1.05;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(44px,8vw,104px)}h2{font-size:clamp(34px,5vw,60px)}h3{font-size:26px}
+h1 i,h2 i{color:var(--teal)}
+p{margin:0 0 1em}img{display:block;width:100%;height:100%;object-fit:cover}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.demo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:10px 20px;background:#101113;color:#fff;font-size:14px}
+.demo a{color:#fff}
+header{position:sticky;top:10px;z-index:20;padding:0 14px;height:0}
+.bar{max-width:1120px;margin:14px auto 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px 10px 20px;border-radius:40px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.8);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 20px 40px -28px var(--deep)}
+.logo{display:flex;align-items:center;gap:10px;font:500 22px Fraunces,serif}
+.logo svg{width:36px;height:36px}
+.draw{stroke-dasharray:80;animation:draw 1.4s ease both}
+@keyframes draw{from{stroke-dashoffset:80}}
+nav{position:relative;display:flex;gap:2px;overflow-x:auto;max-width:100%;scrollbar-width:none}
+nav button{position:relative;z-index:1;flex:none;min-height:44px;padding:0 14px;border:0;background:none;cursor:pointer;font-weight:500;transition:color .3s}
+nav button[aria-current=page]{color:#fff}
+#pill{position:absolute;top:0;left:0;height:44px;border-radius:30px;background:var(--deep);transition:translate .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border:0;border-radius:40px;background:var(--deep);color:#fff;font-weight:700;cursor:pointer;transition:translate .15s,background .3s}
+.btn:hover{background:var(--teal)}
+.btn.mint{background:var(--mint);color:var(--deep)}
+
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;background:var(--deep);border-radius:0 0 48px 48px;overflow:hidden;isolation:isolate}
+.slides{position:absolute;inset:0;z-index:-2}
+.slides img{position:absolute;inset:0;opacity:0;scale:1.14;transition:opacity 1.6s,scale 7s linear}
+.slides img.on{opacity:1;scale:1}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,39,43,.25),rgba(6,39,43,.88)),radial-gradient(520px circle at var(--x,70%) var(--y,30%),rgba(127,227,208,.34),transparent 65%)}
+.hero .w{width:100%;padding-block:140px 64px}
+.hero h1 i{color:var(--mint)}
+.word{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}
+.word>span{display:inline-block;animation:rise 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--n) * 90ms)}
+@keyframes rise{from{translate:0 110%}}
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+
+section{padding:96px 0}
+.page-top{padding-top:150px}
+.reveal{opacity:0;translate:0 44px;transition:opacity .9s,translate .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;translate:0 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;perspective:1200px}
+.card{position:relative;min-height:440px;border-radius:var(--r);overflow:hidden;color:#fff;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .3s,box-shadow .3s;box-shadow:0 30px 50px -34px var(--deep)}
+.card img{position:absolute;inset:0;transition:scale .8s}
+.card:hover img{scale:1.1}
+.card>div{position:absolute;left:14px;right:14px;bottom:14px;padding:18px 20px;border-radius:20px;background:rgba(6,39,43,.55);border:1px solid rgba(255,255,255,.22);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.card p{margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.arch{aspect-ratio:4/5;border-radius:400px 400px var(--r) var(--r);overflow:hidden}
+.dark{background:radial-gradient(700px circle at 85% 10%,#0f4a52,var(--deep) 70%);color:#fff;border-radius:48px}
+.dark h2 i{color:var(--mint)}
+.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.steps li{padding:30px;border-radius:var(--r);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.steps b{display:block;font:300 72px/1 Fraunces,serif;color:var(--mint)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.gal button{padding:0;border:0;border-radius:20px;overflow:hidden;cursor:zoom-in;background:none}
+.gal button:nth-child(1){grid-area:span 2/span 2}
+.gal button:nth-child(4){grid-column:span 2}
+.gal img{transition:scale .6s,filter .4s}
+.gal:hover img{filter:saturate(.35)}
+.gal button:hover img{filter:none;scale:1.07}
+dialog{border:0;padding:0;border-radius:20px;overflow:hidden;width:min(900px,92vw);background:var(--deep)}
+dialog::backdrop{background:rgba(3,18,20,.82);backdrop-filter:blur(6px)}
+dialog img{height:auto}dialog form{padding:10px;text-align:center}
+details{border-bottom:1px solid #c9ddd9}summary{cursor:pointer;padding:24px 0;font:400 24px Fraunces,serif}
+.box{padding:34px;border-radius:var(--r);background:#fff;box-shadow:0 30px 60px -44px var(--deep)}
+label{display:block;font-weight:700;margin-bottom:14px}
+input,textarea{display:block;width:100%;margin-top:6px;min-height:52px;padding:12px 16px;border:1px solid #9dbbb6;border-radius:14px;background:var(--paper)}
+.map{min-height:340px;border-radius:var(--r);background:linear-gradient(115deg,transparent 47%,#fff 47% 51%,transparent 51%),repeating-linear-gradient(0deg,#d8e6e2 0 58px,#fff 58px 66px)}
+footer{padding:40px 0 60px;font-size:14px;opacity:.7}
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;padding:12px;background:#101113;color:#fff;font-size:14px}
+.cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;background:#FF7A00;color:#17181B;font-weight:700;text-decoration:none}
+::view-transition-old(root){animation:.25s both out}
+::view-transition-new(root){animation:.55s cubic-bezier(.2,.8,.2,1) both in}
+@keyframes out{to{opacity:0;translate:0 -18px}}
+@keyframes in{from{opacity:0;translate:0 36px}}
+@media(max-width:800px){.cards,.steps,.split{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}section{padding:64px 0}.page-top{padding-top:200px}.bar{border-radius:26px}.card{min-height:360px}}
+@media(prefers-reduced-motion:reduce){*,*::before,::view-transition-old(root),::view-transition-new(root){animation:none!important;transition:none!important}.reveal{opacity:1;translate:none}}
+#aviso:not(:empty){position:fixed;left:16px;right:16px;bottom:120px;z-index:40;max-width:520px;margin:auto;padding:14px 20px;border-radius:14px;background:#fff;color:#111;box-shadow:0 12px 40px rgba(0,0,0,.35);text-align:center;font-weight:600}
+@media(max-width:800px){.hero{min-height:0}.hero .w{padding-block:130px 36px}}
+</style>
+</head>
+<body>
+<div class="demo"><a href="index.html#planos-site">← Voltar aos planos</a><span>Exemplo fictício do plano Completo</span></div>
+<header><div class="bar">
+  <span class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#06272b"/><path class="draw" d="M9 16c2 8 16 8 18 0M13 11h.1M23 11h.1" fill="none" stroke="#7fe3d0" stroke-width="3" stroke-linecap="round"/></svg>Clínica Clara</span>
+  <nav aria-label="Páginas do exemplo"><span id="pill" aria-hidden="true"></span></nav>
+</div></header>
+<main id="main"></main>
+<footer class="w">Clínica Clara · Rua do Exemplo, 100 · Exemplo fictício · <a href="politica-de-privacidade.html">Privacidade</a></footer>
+<p id="aviso" role="status" class="w" style="font-weight:700;text-align:center"></p>
+<dialog id="zoom" aria-label="Foto ampliada"><img alt=""><form method="dialog"><button class="btn mint">Fechar</button></form></dialog>
+<div class="cta"><span>Completo, R$ 1.297: até 7 páginas</span><a href="https://wa.me/5521971775223?text=Ol%C3%A1%2C%20vi%20o%20exemplo%20e%20quero%20o%20plano%20Completo%20(R%24%201.297)." target="_blank" rel="noopener">Quero um assim</a></div>
+<script>
+(function () {
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var src = function (i) { return 'assets/sites/clinica-' + i + '.webp'; };
+  var img = function (i, alt) { return '<img src="' + src(i) + '" alt="' + alt + '" width="720" height="540">'; };
+  var words = function (t) { return t.split(' ').map(function (w, i) { var em = w[0] === '*'; w = w.replace('*', ''); return '<span class="word"><span style="--n:' + i + '">' + (em ? '<i>' + w + '</i>' : w) + '</span></span>'; }).join(' '); };
+  var go = function (name, label, cls) { return '<button type="button" class="btn ' + (cls || '') + '" data-go="' + name + '">' + label + '</button>'; };
+  var head = function (title, text) { return '<h2>' + title + '</h2><p style="max-width:34em">' + text + '</p>'; };
+
+  var treat = [[3, 'Exames', 'Imagens explicadas com calma, na sua frente.'], [2, 'Alinhadores', 'Correção discreta, no seu ritmo.'], [1, 'Avaliação', 'Conversa e exame antes de qualquer plano.']];
+  var cards = '<div class="cards">' + treat.map(function (t) { return '<article class="card reveal" data-tilt>' + img(t[0], t[1]) + '<div><h3>' + t[1] + '</h3><p>' + t[2] + '</p></div></article>'; }).join('') + '</div>';
+  var steps = '<ol class="steps">' + [['Marque', 'Escolha o horário pelo WhatsApp.'], ['Converse', 'Conte o que incomoda, sem pressa.'], ['Decida', 'Receba o plano explicado antes de começar.']].map(function (s, i) { return '<li class="reveal"><b>' + (i + 1) + '</b><h3>' + s[0] + '</h3><p>' + s[1] + '</p></li>'; }).join('') + '</ol>';
+  var gal = '<div class="gal">' + [0, 1, 2, 3].map(function (i) { return '<button type="button" class="reveal" data-zoom="' + i + '" aria-label="Ampliar foto ' + (i + 1) + '">' + img(i, 'Foto da clínica') + '</button>'; }).join('') + '</div>';
+  var plain = function (body) { return '<section class="page-top"><div class="w">' + body + '</div></section>'; };
+
+  var PAGES = {
+    'Início': '<div class="hero" id="hero"><div class="slides">' + [0, 3, 1].map(function (i, n) { return '<img class="' + (n ? '' : 'on') + '" src="' + src(i) + '" alt="">'; }).join('') + '</div><div class="w"><h1>' + words('Sorrir sem *pensar *duas *vezes') + '</h1><div class="row"><p style="max-width:28em">Odontologia com explicação clara e hora marcada.</p>' + go('Contato', 'Marcar consulta', 'mint') + '</div></div></div>' +
+      '<section><div class="w"><h2 class="reveal">O que <i>cuidamos</i></h2>' + cards + '</div></section>' +
+      '<section class="dark"><div class="w"><h2 class="reveal">Sua primeira <i>visita</i></h2>' + steps + '</div></section>' +
+      '<section><div class="w split"><div class="arch reveal">' + img(3, 'Consultório') + '</div><div class="reveal">' + head('Um lugar para ficar <i>à vontade</i>', 'Ambiente preparado para você chegar tranquilo e sair entendendo o seu tratamento.') + go('Galeria', 'Conhecer o espaço') + '</div></div></section>',
+    'Sobre': plain('<div class="split"><div>' + head('Atender é <i>explicar</i>', 'Você sabe o que será feito, em que ordem e quanto custa antes de começar.') + go('Primeira consulta', 'Como é a primeira consulta') + '</div><div class="arch">' + img(0, 'Consultório') + '</div></div>'),
+    'Tratamentos': plain(head('Tratamentos', 'Passe o mouse para conhecer cada um.') + cards),
+    'Primeira consulta': '<section class="dark page-top" style="border-radius:0 0 48px 48px"><div class="w">' + head('Sua primeira <i>consulta</i>', 'Três passos, sem surpresa.') + steps + '</div></section>',
+    'Galeria': plain(head('Nosso <i>espaço</i>', 'Toque em uma foto para ampliar.') + gal),
+    'Dúvidas': plain('<h2>Perguntas <i>frequentes</i></h2><details><summary>Preciso marcar antes?</summary><p>Sim, pelo WhatsApp ou pelo formulário.</p></details><details><summary>Posso remarcar?</summary><p>Pode, avisando com antecedência.</p></details><details><summary>O que levo na primeira vez?</summary><p>Um documento e exames anteriores, se tiver.</p></details>'),
+    'Contato': plain(head('Vamos <i>conversar</i>', 'Deixe sua mensagem ou chame no WhatsApp.') + '<div class="split"><form class="box"><label>Nome<input name="nome" autocomplete="name" required></label><label>Telefone<input name="tel" type="tel" autocomplete="tel" required></label><label>Mensagem<textarea name="msg" rows="3"></textarea></label><button class="btn">Enviar</button></form><div class="map" role="img" aria-label="Mapa ilustrativo"></div></div>')
+  };
+
+  var main = document.getElementById('main'), nav = document.querySelector('nav'), pill = document.getElementById('pill'), aviso = document.getElementById('aviso'), zoom = document.getElementById('zoom');
+  var names = Object.keys(PAGES), tabs = names.map(function (n) { var b = document.createElement('button'); b.type = 'button'; b.textContent = n; b.dataset.go = n; nav.appendChild(b); return b; });
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .15 });
+  var movePill = function (b) { pill.style.width = b.offsetWidth + 'px'; pill.style.translate = b.offsetLeft + 'px 0'; };
+
+  function render(name) {
+    main.innerHTML = PAGES[name];
+    aviso.textContent = '';
+    tabs.forEach(function (b) { if (b.dataset.go === name) { b.setAttribute('aria-current', 'page'); movePill(b); nav.scrollTo({ left: b.offsetLeft - 60 }); } else b.removeAttribute('aria-current'); });
+    main.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    scrollTo({ top: 0, behavior: 'instant' });
+  }
+  function open(name) { if (document.startViewTransition && !still) document.startViewTransition(function () { render(name); }); else render(name); }
+
+  document.addEventListener('click', function (e) {
+    var g = e.target.closest('[data-go]'), z = e.target.closest('[data-zoom]');
+    if (g) open(g.dataset.go);
+    if (z) { zoom.querySelector('img').src = src(z.dataset.zoom); zoom.querySelector('img').alt = 'Foto ampliada da clínica'; zoom.showModal(); }
+  });
+  main.addEventListener('submit', function (e) { e.preventDefault(); aviso.textContent = 'Isto é um exemplo: no seu site, o formulário envia de verdade.'; });
+  if (!still) {
+    var at = 0;
+    setInterval(function () { var s = main.querySelectorAll('.slides img'); if (!s.length || document.hidden) return; at = (at + 1) % s.length; s.forEach(function (el, i) { el.classList.toggle('on', i === at); }); }, 4500);
+    addEventListener('pointermove', function (e) {
+      var h = document.getElementById('hero');
+      if (h) { var r = h.getBoundingClientRect(); h.style.setProperty('--x', e.clientX - r.left + 'px'); h.style.setProperty('--y', e.clientY - r.top + 'px'); }
+      var t = e.target.closest && e.target.closest('[data-tilt]');
+      main.querySelectorAll('[data-tilt]').forEach(function (c) { if (c !== t) c.style.cssText = ''; });
+      if (t) { var q = t.getBoundingClientRect(); t.style.setProperty('--ry', ((e.clientX - q.left) / q.width - .5) * 9 + 'deg'); t.style.setProperty('--rx', -((e.clientY - q.top) / q.height - .5) * 9 + 'deg'); }
+    });
+  }
+  addEventListener('resize', function () { movePill(nav.querySelector('[aria-current]')); });
+  render(names[0]);
+  document.fonts.ready.then(function () { movePill(nav.querySelector('[aria-current]')); });
+})();
+</script>
+<script src="assets/medir.js"></script>
+<script src="assets/fx.js?v=3" defer></script>
+</body>
+</html>

@@ -2,7 +2,7 @@
   "hosting": {
     "site": "flateka",
     "public": ".",
-    "ignore": ["firebase.json", ".claude/**", "marketing/**", ".git/**", "**/.*/**", "build/**", "README.md", ".github/**", "**/.*", "**/node_modules/**"],
+    "ignore": ["firebase.json", ".claude/**", "marketing/**", "amostra-animacao.html", ".git/**", "**/.*/**", "build/**", "README.md", ".github/**", "**/.*", "**/node_modules/**"],
     "cleanUrls": true,
     "headers": [
       { "source": "**/*.@(css|js|svg|png|jpg|webp)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] }

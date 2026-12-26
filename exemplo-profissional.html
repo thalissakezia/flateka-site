@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Oficina Rota: exemplo do plano Profissional | Flateka</title>
+<link rel="icon" href="assets/logo-icone.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--y:#f2b90c;--bg:#101114;--panel:#1b1d22}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#f1f1ee;font:17px/1.6 Barlow,sans-serif;overflow-x:hidden;padding-bottom:76px}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;line-height:.95;margin:0 0 .4em}
+h1{font-size:clamp(56px,10vw,128px);font-style:italic}h2{font-size:clamp(40px,6vw,72px)}h3{font-size:30px}
+h1 span{color:var(--y)}
+p{margin:0 0 1em}img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.demo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:10px 20px;background:#000;font-size:14px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:9;background:rgba(16,17,20,.9);border-bottom:2px solid var(--y)}
+header .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;font:800 30px 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.logo svg{width:44px;height:44px;transition:rotate 1s}
+.logo:hover svg{rotate:360deg}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{min-height:44px;padding:0 16px;border:0;background:none;cursor:pointer;font-weight:600;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);transition:background .2s}
+nav button:hover{background:var(--panel)}
+nav button[aria-current=page]{background:var(--y);color:#111}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 38px;border:0;background:var(--y);color:#111;font:800 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;cursor:pointer;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:scale .2s}
+.btn:hover{scale:1.05}
+.hero{position:relative;min-height:76vh;display:flex;align-items:center;isolation:isolate;overflow:hidden}
+.hero>img{position:absolute;inset:0;z-index:-2;animation:pan 14s ease-in-out infinite alternate}
+@keyframes pan{to{scale:1.12;translate:-2% 0}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,var(--bg) 35%,rgba(16,17,20,.25))}
+.hero .w{width:100%}
+.hero .w>*{animation:slide .8s cubic-bezier(.2,.8,.2,1) both}
+.hero .w>:nth-child(2){animation-delay:.12s}.hero .w>:nth-child(3){animation-delay:.24s}
+@keyframes slide{from{opacity:0;translate:-60px 0}}
+section{padding:72px 0}
+.page{animation:wipe .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes wipe{from{clip-path:polygon(0 0,0 0,-20% 100%,-20% 100%)}to{clip-path:polygon(0 0,120% 0,100% 100%,0 100%)}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;background:var(--panel);padding:30px;border-left:4px solid var(--y);transition:translate .3s}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(242,185,12,.22),transparent 65%);transition:opacity .3s}
+.card:hover{translate:0 -8px}.card:hover::after{opacity:1}
+.card small{font:800 56px 'Barlow Condensed',sans-serif;color:var(--y)}
+.big{aspect-ratio:21/9;overflow:hidden;margin-bottom:12px}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.thumbs button{padding:0;aspect-ratio:4/3;border:3px solid transparent;background:none;cursor:pointer;opacity:.5;transition:opacity .3s}
+.thumbs button[aria-pressed=true]{border-color:var(--y);opacity:1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{background:var(--panel);padding:34px}
+.map{min-height:300px;background:linear-gradient(115deg,transparent 47%,#3a3d45 47% 51%,transparent 51%),repeating-linear-gradient(0deg,#23252b 0 56px,#3a3d45 56px 62px)}
+footer{padding-block:30px;font-size:14px;opacity:.7}
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;padding:12px;background:#000;font-size:14px}
+.cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;background:#FF7A00;color:#17181B;font-weight:600;text-decoration:none}
+@media(max-width:760px){.cards,.two{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(2,1fr)}.big{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#aviso:not(:empty){position:fixed;left:16px;right:16px;bottom:120px;z-index:40;max-width:520px;margin:auto;padding:14px 20px;border-radius:14px;background:#fff;color:#111;box-shadow:0 12px 40px rgba(0,0,0,.35);text-align:center;font-weight:600}
+</style>
+</head>
+<body>
+<div class="demo"><a href="index.html#planos-site">← Voltar aos planos</a><span>Exemplo fictício do plano Profissional: 4 páginas</span></div>
+<header><div class="w"><span class="logo"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" fill="none" stroke="#f2b90c" stroke-width="5"/><circle cx="22" cy="22" r="5" fill="#f2b90c"/><path d="M22 5v12M8 32l10-7M36 32l-10-7" stroke="#f2b90c" stroke-width="4"/></svg>Oficina Rota</span><nav aria-label="Páginas do exemplo"></nav></div></header>
+<main></main>
+<footer class="w">Oficina Rota · Rua do Exemplo, 100 · Exemplo fictício · <a href="politica-de-privacidade.html">Privacidade</a></footer>
+<p id="aviso" role="status" class="w" style="text-align:center;font-weight:600"></p>
+<div class="cta"><span>Profissional, R$ 797: até 4 páginas</span><a href="https://wa.me/5521971775223?text=Ol%C3%A1%2C%20vi%20o%20exemplo%20e%20quero%20o%20plano%20Profissional%20(R%24%20797)." target="_blank" rel="noopener">Quero um assim</a></div>
+<script>
+(function () {
+  var src = function (i) { return 'assets/sites/oficina-' + i + '.webp'; };
+  var btn = '<button type="button" class="btn" data-demo>Pedir orçamento</button>';
+  var cards = '<div class="cards">' + [['Revisão', 'Óleo, filtros e itens de segurança.'], ['Motor', 'Diagnóstico explicado antes do reparo.'], ['Freios', 'Para rodar firme e sem barulho.']].map(function (s, i) { return '<article class="card"><small>0' + (i + 1) + '</small><h3>' + s[0] + '</h3><p>' + s[1] + '</p></article>'; }).join('') + '</div>';
+  var PAGES = {
+    'Início': '<div class="hero"><img src="' + src(0) + '" alt=""><div class="w"><h1>Seu carro<br><span>pronto para rodar</span></h1><p>Orçamento explicado antes do serviço.</p><p><b class="open"></b></p><div>' + btn + '</div></div></div><section class="w"><h2>O que fazemos</h2>' + cards + '</section>',
+    'Serviços': '<section class="w"><h2>Serviços</h2><p>Passe o mouse sobre cada um.</p>' + cards + '</section>',
+    'Galeria': '<section class="w"><h2>Nosso trabalho</h2><div class="big"><img id="big" src="' + src(0) + '" alt="Foto em destaque da oficina"></div><div class="thumbs">' + [0, 1, 2, 3].map(function (i) { return '<button type="button" data-foto="' + i + '" aria-pressed="' + !i + '" aria-label="Ver foto ' + (i + 1) + '"><img src="' + src(i) + '" alt=""></button>'; }).join('') + '</div></section>',
+    'Contato': '<section class="w"><h2>Mapa e horários</h2><div class="two"><div class="box"><h3>Segunda a sábado</h3><p>8h às 18h<br>Rua do Exemplo, 100</p>' + btn + '</div><div class="map" role="img" aria-label="Mapa ilustrativo"></div></div></section>'
+  };
+  var main = document.querySelector('main'), nav = document.querySelector('nav'), aviso = document.getElementById('aviso');
+  var tabs = Object.keys(PAGES).map(function (n) { var b = document.createElement('button'); b.type = 'button'; b.textContent = n; nav.appendChild(b); b.onclick = function () { show(n); scrollTo(0, 0); }; return b; });
+  var d = new Date(), aberto = d.getDay() > 0 && d.getHours() >= 8 && d.getHours() < 18; // segunda a sábado, 8h às 18h
+  function show(n) { main.innerHTML = '<div class="page">' + PAGES[n] + '</div>'; aviso.textContent = ''; var o = main.querySelector('.open'); if (o) o.textContent = aberto ? '● Aberto agora' : '○ Fechado agora, mande sua mensagem'; tabs.forEach(function (b) { if (b.textContent === n) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }); }
+  main.addEventListener('click', function (e) {
+    var f = e.target.closest('[data-foto]');
+    if (f) { document.getElementById('big').src = src(f.dataset.foto); main.querySelectorAll('[data-foto]').forEach(function (b) { b.setAttribute('aria-pressed', b === f); }); }
+    if (e.target.closest('[data-demo]')) aviso.textContent = 'Isto é um exemplo: no seu site, este botão funciona de verdade.';
+  });
+  main.addEventListener('pointermove', function (e) { var c = e.target.closest('.card'); if (c) { var r = c.getBoundingClientRect(); c.style.setProperty('--mx', e.clientX - r.left + 'px'); c.style.setProperty('--my', e.clientY - r.top + 'px'); } });
+  show('Início');
+})();
+</script>
+<script src="assets/medir.js"></script>
+<script src="assets/fx.js?v=3" defer></script>
+</body>
+</html>

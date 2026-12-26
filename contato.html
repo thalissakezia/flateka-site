@@ -8,7 +8,7 @@
 <link rel="icon" href="assets/logo-icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=15">
 <link rel="canonical" href="https://flateka.web.app/contato">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Flateka">
 <meta property="og:title" content="Contato — Flateka"><meta property="og:description" content="Fale com a Flateka pelo WhatsApp (21) 97177-5223 ou por e-mail. Primeira conversa gratuita e sem compromisso.">
@@ -37,7 +37,7 @@
       <label>Seu nome<input type="text" id="nome" autocomplete="name" placeholder="Maria Souza"></label>
       <label>Nome da empresa<input type="text" id="empresa" autocomplete="organization" placeholder="Loja da Maria"></label>
       <label>O que você precisa
-        <select id="interesse"><option>Ainda não sei, quero conversar</option><option>Raio-X digital</option><option>Placas NFC e QR</option><option>Atendimento automático</option><option>Agenda online</option><option>Dashboard em Power BI</option><option>Site</option></select>
+        <select id="interesse"><option>Site</option><option>Biosite</option><option>Ainda não sei, quero conversar</option><option>Raio-X digital</option><option>Placas NFC e QR</option><option>Atendimento automático</option><option>Agenda online</option><option>Dashboard em Power BI</option></select>
       </label>
       <label>Mensagem (opcional)<textarea id="msg" rows="4" placeholder="Conte um pouco sobre a sua empresa"></textarea></label>
       <a class="btn primary" id="send" href="#">Enviar pelo WhatsApp</a>
@@ -47,7 +47,7 @@
 </section>
 </main>
 <footer id="foot"></footer>
-<script src="assets/app.js?v=6"></script>
+<script src="assets/app.js?v=15"></script>
 <script>
 var ids = ['nome', 'empresa', 'interesse', 'msg'].reduce(function (o, k) { o[k] = document.getElementById(k); return o; }, {});
 function upd() {
@@ -55,8 +55,10 @@ function upd() {
   document.getElementById('send').href = FX.WA(t);
 }
 Object.keys(ids).forEach(function (k) { ids[k].addEventListener('input', upd); });
-document.getElementById('f').addEventListener('submit', function (e) { e.preventDefault(); location.href = document.getElementById('send').href; });
+// sem botão de submit, o Enter precisa clicar no link (que também conta na medição)
+document.getElementById('f').addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); document.getElementById('send').click(); } });
 upd();
 </script>
+<script src="assets/fx.js?v=3" defer></script>
 </body>
 </html>

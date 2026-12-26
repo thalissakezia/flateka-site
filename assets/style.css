@@ -263,7 +263,7 @@ footer.foot img{height:42px;width:auto;margin-bottom:12px;filter:invert(1) hue-r
 .hbar>div{display:flex;justify-content:space-between;font-size:14px}
 .hbar i{display:block;height:8px;border-radius:4px;background:var(--grad)}
 .hbar u{display:block;height:8px;border-radius:4px;background:#F3E4D6;text-decoration:none;overflow:hidden}
-@media(max-width:760px){.dash{grid-template-columns:1fr}.dash aside{flex-direction:row;flex-wrap:wrap;align-items:center;padding:14px}.dash aside nav{flex-direction:row;flex-wrap:wrap}}
+@media(max-width:760px){.dash{grid-template-columns:minmax(0,1fr)}.bars{gap:4px}.bars div{min-width:0;font-size:9px}.dash aside{flex-direction:row;flex-wrap:wrap;align-items:center;padding:14px}.dash aside nav{flex-direction:row;flex-wrap:wrap}}
 .report{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,56px);display:flex;flex-direction:column;gap:28px;box-shadow:var(--shadow)}
 .report,.report>*{min-width:0;max-width:100%}
 .report table{width:100%;border-collapse:collapse;font-size:14px}
