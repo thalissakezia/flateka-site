@@ -7,90 +7,146 @@
 <meta name="description" content="Exemplo fictício de site para salão de beleza, com serviços, horários e botão de WhatsApp.">
 <link rel="icon" href="assets/logo-icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=15">
-<style>
-/* este exemplo tem a identidade da empresa fictícia (Studio Exemplo), não a da Flateka */
-.s{background:#FAF6F2;color:#2B2420;font-family:Inter,system-ui,sans-serif}
-.s h2,.s h3,.s h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:0}
-.s a{color:inherit}
-.s .sbtn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:25px;background:#8C4A3C;color:#fff;text-decoration:none;font-weight:600;transition:transform .2s,background .2s}
-.s .sbtn:hover{transform:translateY(-2px);background:#74392D}
-.s .sbtn.o{background:transparent;color:#2B2420;border:1px solid #8C7B71}
-.s .sbtn.o:hover{background:#2B2420;color:#fff}
-.s nav a{color:#6B5D55;text-decoration:none;transition:color .2s}.s nav a:hover{color:#2B2420}
-.srow{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid #D8C6B8}
-.srow b{font-weight:600}.srow span.p{font:500 24px 'Cormorant Garamond',serif;white-space:nowrap}
-.photo{margin:0;width:100%;max-width:460px;justify-self:center}.photo img{width:100%;height:auto;display:block}
-@media(max-width:800px){.s .two2{grid-template-columns:1fr!important}.s h1{font-size:48px!important;line-height:1.05!important}.photo{max-width:340px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://flateka.web.app/exemplo-site-salao">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Flateka">
 <meta property="og:title" content="Exemplo: site de salão — Flateka"><meta property="og:description" content="Exemplo fictício de site para salão de beleza, com serviços, horários e botão de WhatsApp.">
-<meta property="og:url" content="https://flateka.web.app/exemplo-site-salao"><meta property="og:image" content="https://flateka.web.app/assets/og-flateka.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://flateka.web.app/exemplo-site-salao"><meta property="og:image" content="https://flateka.web.app/assets/og-flateka.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<style>
+/* identidade da empresa fictícia (Studio Exemplo): vinho, rosé e creme */
+:root{--wine:#2A0F1C;--rose:#E8A598;--cream:#FBF4EF;--ink:#2A1A20;--mute:#7A6169}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;padding-bottom:84px}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(34px,5vw,60px);margin-bottom:14px}em{color:var(--rose)}
+a{color:inherit}img{display:block;max-width:100%}
+.w{max-width:1120px;margin:0 auto;padding-inline:22px}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#160810;color:#F4DCD5;font-size:13px;padding:8px 22px}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;background:var(--wine);color:#fff;overflow:hidden;border-radius:0 0 36px 36px}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(32,8,20,.94) 10%,rgba(42,15,28,.45) 55%,rgba(42,15,28,.55))}
+nav{position:absolute;left:0;right:0;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px}
+nav b{font:600 24px Fraunces,serif}nav div{display:flex;gap:26px}nav a{text-decoration:none;font-weight:600;font-size:15px}
+.hero .w{position:relative;z-index:1;width:100%;padding-top:140px;padding-bottom:56px}
+h1{font-size:clamp(46px,8.4vw,108px);max-width:11ch}
+.hero p{max-width:34ch;margin:18px 0 26px;color:#F4DCD5;font-size:19px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border:0;border-radius:99px;background:var(--rose);color:var(--wine);font:700 16px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.55)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero p.rate{margin:20px 0 0;max-width:none;font-size:14px;color:#D9BDB6}
+section.s{padding-block:88px 0}
+.lead{color:var(--mute);max-width:52ch}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+article{position:relative;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 18px 40px -28px rgba(42,15,28,.5)}
+article img{width:100%;aspect-ratio:4/3;object-fit:cover}
+article div{padding:22px}article h3{font-size:28px}article p{color:var(--mute);font-size:15px}
+article span{display:flex;justify-content:space-between;padding-top:12px;margin-top:12px;border-top:1px solid #F0DFD9;font-size:15px}
+article span b{font-family:Fraunces,serif;font-size:19px}
+.book{margin-top:88px;background:var(--wine);color:#fff;border-radius:36px;padding:56px 32px}
+.book .lead{color:#D9BDB6}
+.book h3{font:700 13px Figtree,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--rose);margin:28px 0 10px}
+.chip{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid rgba(255,255,255,.3);background:none;color:#fff;font:600 15px Figtree,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.chip[aria-pressed=true]{background:var(--cream);color:var(--wine);border-color:var(--cream)}
+#resumo{margin:28px 0 16px;font:italic 400 24px/1.3 Fraunces,serif;min-height:32px}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;margin-top:32px}
+.gal figure{border-radius:24px;overflow:hidden}
+.gal img{width:100%;height:420px;object-fit:cover;transition:transform .6s}.gal figure:hover img{transform:scale(1.07)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.visit>div{background:#F3E3DC;border-radius:24px;padding:32px}.visit h3{font-size:30px;margin-bottom:8px}
+.sell{text-align:center;padding-block:96px 48px}.sell .lead{margin:0 auto 24px}
+.sell small{display:block;margin-top:24px;font-size:14px;color:var(--mute)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:16px;align-items:center;justify-content:center;background:#160810;color:#fff;padding:12px 16px;font-size:14px}
+.bar .btn{min-height:46px;padding:0 22px;white-space:nowrap}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+@media(max-width:800px){
+  nav div{display:none}
+  .grid,.gal,.visit{grid-template-columns:1fr}
+  .gal img{height:300px}
+  .book{padding:40px 20px;border-radius:28px}
+  section.s{padding-block:64px 0}.book{margin-top:64px}
+}
+</style>
 </head>
-<body data-nobar>
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<header id="top"></header>
-<main id="conteudo">
-<div class="wrap" style="padding-top:36px;padding-bottom:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center">
-  <a href="exemplos.html">← Voltar aos exemplos</a>
-  <span class="demo-note">Projeto demonstrativo feito pela Flateka · empresa fictícia</span>
-</div>
-<div class="s">
-  <div style="background:#2B2420;color:#F3E9E0;font-size:12px;text-align:center;padding:6px">Projeto demonstrativo feito pela Flateka · empresa fictícia</div>
-  <header class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px">
-    <span style="font:600 30px 'Cormorant Garamond',serif">Studio Exemplo</span>
-    <nav aria-label="Navegação do exemplo" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px">
-      <a href="#servicos">Serviços</a><a href="#agenda">Agenda</a><a href="#onde">Onde estamos</a><a class="sbtn" href="#agenda" style="min-height:44px">Agendar horário</a>
-    </nav>
-  </header>
-  <section class="wrap two2" style="display:grid;grid-template-columns:1fr 1fr;gap:56px;padding-top:40px;padding-bottom:72px;align-items:center">
-    <div style="display:flex;flex-direction:column;gap:24px">
-      <h1 style="font-size:72px;line-height:1.02">Cabelo bem cuidado, sem pressa.</h1>
-      <p style="font-size:18px;color:#6B5D55">Corte, cor e tratamentos. Agende pelo site ou pelo WhatsApp e receba lembrete um dia antes.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="sbtn" href="#agenda">Ver horários livres</a><a class="sbtn o" href="#onde">Falar no WhatsApp</a></div>
-      <p style="font-size:14px;color:#6B5D55">4,8 de nota no Google · 240 avaliações (exemplo)</p>
-    </div>
-    <figure class="photo"><img src="assets/salao/salao-arco.webp" width="1038" height="1277" alt="Salão de beleza com espelho redondo iluminado, cadeiras pretas e bancada de madeira"></figure>
-  </section>
-  <section id="servicos" style="background:#F1E7DE;padding:72px 0">
-    <div class="wrap">
-      <h2 style="font-size:48px;margin-bottom:24px">Serviços e preços</h2>
-      <div id="svc" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 72px"></div>
-    </div>
-  </section>
-  <section id="agenda" class="wrap" style="padding-top:72px;padding-bottom:20px">
-    <h2 style="font-size:40px;margin-bottom:20px">Agende em três passos</h2>
-    <div id="steps" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px"></div>
-    <div id="slot" aria-live="polite" style="margin-top:20px;font-weight:600;min-height:28px"></div>
-  </section>
-  <section id="onde" class="wrap" style="padding-top:40px;padding-bottom:72px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px">
-    <div><h3 style="font-size:30px;margin-bottom:8px">Lembrete automático</h3><p style="color:#6B5D55">Mensagem no WhatsApp um dia antes, com opção de remarcar.</p></div>
-    <div><h3 style="font-size:30px;margin-bottom:8px">Onde estamos</h3><p style="color:#6B5D55">Rua do Exemplo, 100 · ter a sáb, 9h às 19h.</p></div>
-  </section>
-</div>
-<section class="sec">
-  <div class="wrap center" style="max-width:720px">
-    <h2>Quer um site assim para a sua empresa?</h2>
-    <p class="lead">Criação de site a partir de R$ 450, com botão de WhatsApp. Agendamento e lembrete são extras, combinados à parte.</p>
-    <a class="btn primary" href="#" id="cta">Pedir meu site</a>
+<body>
+<div class="top"><a href="exemplos.html">← Voltar aos exemplos</a><span>Exemplo fictício feito pela Flateka</span></div>
+<main>
+<header class="hero">
+  <img src="assets/sites/salao-0.webp" width="720" height="540" alt="Profissional secando o cabelo de uma cliente no salão">
+  <nav aria-label="Navegação do exemplo"><b>Studio Exemplo</b><div><a href="#servicos">Serviços</a><a href="#agenda">Horários</a><a href="#galeria">Galeria</a><a href="#onde">Onde estamos</a></div></nav>
+  <div class="w">
+    <h1>Saia daqui <em>se amando</em> no espelho</h1>
+    <p>Corte, cor e cuidado com hora marcada, sem pressa e sem fila.</p>
+    <div class="row"><a class="btn" href="#agenda">Escolher meu horário</a><a class="btn o" href="#servicos">Ver preços</a></div>
+    <p class="rate">4,8 de nota no Google · 240 avaliações (exemplo)</p>
+  </div>
+</header>
+
+<section class="s w" id="servicos">
+  <h2>O que vamos <em>fazer hoje?</em></h2>
+  <p class="lead">Preço à vista na tela. Ninguém precisa perguntar no direct.</p>
+  <div class="grid">
+    <article><img src="assets/sites/salao-1.webp" width="720" height="540" loading="lazy" alt="Cabelo longo com mechas iluminadas"><div><h3>Cor e mechas</h3><p>Avaliação antes, para o tom certo.</p><span>Coloração <b>R$ 160+</b></span><span>Mechas <b>R$ 280+</b></span></div></article>
+    <article><img src="assets/sites/salao-2.webp" width="720" height="540" loading="lazy" alt="Mulher de cabelo crespo volumoso"><div><h3>Corte e forma</h3><p>Lavagem e finalização inclusas.</p><span>Feminino <b>R$ 80</b></span><span>Masculino <b>R$ 45</b></span></div></article>
+    <article><img src="assets/sites/salao-3.webp" width="720" height="540" loading="lazy" alt="Cliente relaxando durante a lavagem"><div><h3>Cuidado</h3><p>Quarenta minutos só para os fios.</p><span>Hidratação <b>R$ 70</b></span><span>Escova <b>R$ 55</b></span></div></article>
   </div>
 </section>
+
+<section class="w" id="agenda">
+  <div class="book">
+    <h2>Seu horário em <em>dois toques</em></h2>
+    <p class="lead">Demonstração: nada é agendado.</p>
+    <h3>Serviço</h3><div class="row" id="svc"></div>
+    <h3>Horário</h3><div class="row" id="hora"></div>
+    <p id="resumo" aria-live="polite">Escolha o serviço e o horário.</p>
+    <button class="btn" id="reservar" type="button">Confirmar pelo WhatsApp</button>
+  </div>
+</section>
+
+<section class="s w" id="galeria">
+  <h2>Feito <em>por aqui</em></h2>
+  <div class="gal">
+    <figure><img src="assets/sites/salao-2.webp" width="720" height="540" loading="lazy" alt="Cachos definidos"></figure>
+    <figure><img src="assets/sites/salao-1.webp" width="720" height="540" loading="lazy" alt="Mechas em cabelo longo"></figure>
+    <figure><img src="assets/sites/salao-3.webp" width="720" height="540" loading="lazy" alt="Lavatório do salão"></figure>
+  </div>
+</section>
+
+<section class="s w visit" id="onde">
+  <div><h3>Onde estamos</h3><p>Rua do Exemplo, 100<br>Terça a sábado, 9h às 19h</p></div>
+  <div><h3>Primeira vez?</h3><p>Chegue dez minutos antes e traga uma foto do resultado que você quer.</p></div>
+</section>
+
+<section class="w sell">
+  <h2>Quer um site assim para o <em>seu salão?</em></h2>
+  <p class="lead">Site a partir de R$ 450, pronto em até 1 semana depois de receber suas fotos e informações, com botão de WhatsApp. Agendamento e lembrete são extras, combinados à parte.</p>
+  <a class="btn" href="https://wa.me/5521971775223?text=Ol%C3%A1%2C%20vi%20o%20site%20de%20sal%C3%A3o%20de%20exemplo%20no%20site%20da%20Flateka%20e%20quero%20um%20site." target="_blank" rel="noopener">Pedir meu site</a>
+  <small><a href="politica-de-privacidade.html">Política de privacidade</a></small>
+</section>
 </main>
-<footer id="foot"></footer>
-<script src="assets/app.js?v=15"></script>
+<div class="bar"><span>Gostou deste site?</span><a class="btn" href="https://wa.me/5521971775223?text=Ol%C3%A1%2C%20quero%20um%20site%20como%20o%20do%20Studio%20Exemplo." target="_blank" rel="noopener">Quero um assim</a></div>
 <script>
-document.getElementById('cta').href = FX.WA('Olá, vi o site de salão de exemplo no site da Flateka e quero um site.');
-var S = [['Corte feminino', 'Lavagem e finalização inclusas', 'R$ 80'], ['Escova', 'Cabelo curto ou médio', 'R$ 55'], ['Hidratação', 'Tratamento de 40 minutos', 'R$ 70'], ['Coloração', 'A partir de, conforme o comprimento', 'R$ 160'], ['Mechas', 'Avaliação gratuita antes', 'R$ 280'], ['Corte masculino', 'Máquina e tesoura', 'R$ 45']];
-document.getElementById('svc').innerHTML = S.map(function (s) { return '<div class="srow"><div><b>' + s[0] + '</b><span style="display:block;font-size:14px;color:#6B5D55">' + s[1] + '</span></div><span class="p">' + s[2] + '</span></div>'; }).join('');
-var st = [['1. Escolha o serviço', 'Corte, escova, cor ou tratamento.'], ['2. Escolha o horário', 'Toque num horário livre abaixo.'], ['3. Receba a confirmação', 'Na hora, com lembrete no dia anterior.']];
-document.getElementById('steps').innerHTML = st.map(function (s) { return '<div style="background:#fff;border-radius:16px;padding:22px"><b>' + s[0] + '</b><p style="color:#6B5D55;font-size:15px;margin-top:4px">' + s[1] + '</p></div>'; }).join('') ;
-var slot = document.getElementById('slot');
-slot.innerHTML = ['Sex 10h', 'Sex 15h', 'Sáb 9h', 'Sáb 11h'].map(function (t) { return '<button class="sbtn o" style="margin:0 8px 8px 0;cursor:pointer;background:transparent;font:600 15px Inter,sans-serif">' + t + '</button>'; }).join('') + '<div id="conf" style="margin-top:8px"></div>';
-slot.onclick = function (e) { var b = e.target.closest('button'); if (b) document.getElementById('conf').textContent = 'Horário reservado de exemplo: ' + b.textContent + '. (Demonstração: nada foi agendado.)'; };
+(function () {
+  var pick = {};
+  function chips(id, list) {
+    var box = document.getElementById(id);
+    box.innerHTML = list.map(function (t) { return '<button type="button" class="chip" aria-pressed="false">' + t + '</button>'; }).join('');
+    box.onclick = function (e) {
+      var b = e.target.closest('.chip'); if (!b) return;
+      box.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', c === b); });
+      pick[id] = b.firstChild.textContent;
+      document.getElementById('resumo').textContent = pick.svc && pick.hora ? pick.svc + ', ' + pick.hora + '. Combinado?' : 'Agora escolha o ' + (pick.svc ? 'horário.' : 'serviço.');
+    };
+  }
+  chips('svc', ['Corte', 'Cor', 'Mechas', 'Hidratação', 'Escova']);
+  chips('hora', ['Sex 10h', 'Sex 15h', 'Sáb 9h', 'Sáb 11h']);
+  document.getElementById('reservar').onclick = function () {
+    document.getElementById('resumo').textContent = 'Demonstração: no site de um salão de verdade, abriria o WhatsApp com o pedido pronto.';
+  };
+})();
 </script>
+<script src="assets/medir.js"></script>
 <script src="assets/fx.js?v=3" defer></script>
 </body>
 </html>
