@@ -634,3 +634,20 @@ body{overflow-x:clip}
 @media(max-width:700px){
   html,*{-webkit-tap-highlight-color:transparent}
 }
+
+/* botões: o degradê corre e o brilho passa, no mouse e no toque */
+.btn.primary,nav.main a.btn:not(.wa-menu){background-image:linear-gradient(100deg,#FF7A00,#FF4A1F,#FF9A3D);background-size:200% 100%}
+.btn.primary:hover,.btn.primary:active,nav.main a.btn:hover{background-position:100% 0}
+.btn.primary:active::after{left:140%}
+.btn.ghost:hover,.btn.dark:hover{box-shadow:0 12px 26px -14px rgba(255,90,20,.9)}
+nav.main a.wa-menu{display:none}
+/* menu no celular: abre suave e leva direto ao WhatsApp */
+@media(max-width:900px){
+  nav.main.open{animation:menu-in .25s ease-out}
+  nav.main.open>a{animation:menu-item .35s ease-out both}
+  nav.main.open>a:nth-child(2){animation-delay:40ms}nav.main.open>a:nth-child(3){animation-delay:80ms}nav.main.open>a:nth-child(4){animation-delay:120ms}nav.main.open>a:nth-child(5){animation-delay:160ms}nav.main.open>a:nth-child(n+6){animation-delay:200ms}
+  nav.main a.wa-menu{display:flex;background:#25D366;color:#06210F;margin-top:10px}
+}
+@keyframes menu-in{from{opacity:0;transform:translateY(-10px)}}
+@keyframes menu-item{from{opacity:0;transform:translateX(-14px)}}
+@media(prefers-reduced-motion:reduce){nav.main.open,nav.main.open>a{animation:none!important}}

@@ -32,7 +32,8 @@
       '<button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">' + svg('M4 7h16M4 12h16M4 17h16', 22) + '</button>' +
       '<nav class="main" id="menu" aria-label="Principal">' +
       PAGES.map(function (p) { return '<a href="' + p[0] + '"' + (here === p[0] ? ' aria-current="page"' : '') + '>' + p[1] + '</a>'; }).join('') +
-      '<a class="btn" href="contato.html"' + (here === 'contato.html' ? ' aria-current="page"' : '') + '>Fale Conosco</a></nav></div>';
+      '<a class="btn" href="contato.html"' + (here === 'contato.html' ? ' aria-current="page"' : '') + '>Fale Conosco</a>' +
+      '<a class="btn wa-menu" href="' + WA('Olá, vim pelo site da Flateka.') + '" target="_blank" rel="noopener">Chamar no WhatsApp</a></nav></div>';
     var b = top.querySelector('.burger'), m = top.querySelector('nav');
     b.addEventListener('click', function () { var o = m.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { m.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); } });
